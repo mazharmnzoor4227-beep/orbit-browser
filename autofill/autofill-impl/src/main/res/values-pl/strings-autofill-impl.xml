@@ -318,9 +318,9 @@
     <string name="importBookmarksFromGoogleCancelConfirmationDialogCancelImport">Anuluj import</string>
     <string name="importBookmarksFromGoogleCancelConfirmationDialogContinue">Kontynuuj</string>
     <string name="importBookmarksFromGoogleSuccessBookmarksCount" instruction="Placeholder is the number of bookmarks that were imported">Zakładki: %1$d</string>
-    <string name="importBookmarksSuccessTitle">@string/importToOrbit</string>
+    <string name="importBookmarksSuccessTitle">@string/importToDuckDuckGo</string>
     <string name="importBookmarksFinalDoneButton">Zamknij</string>
-    <string name="importBookmarksErrorTitle">@string/importToOrbit</string>
+    <string name="importBookmarksErrorTitle">@string/importToDuckDuckGo</string>
     <string name="importBookmarksErrorGenericMessage">Wystąpił błąd</string>
     <string name="importBookmarksErrorGenericMessageSecondary">Upewnij się, że masz połączenie z internetem, i spróbuj ponownie.</string>
 

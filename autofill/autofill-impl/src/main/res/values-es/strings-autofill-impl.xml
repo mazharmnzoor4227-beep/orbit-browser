@@ -306,9 +306,9 @@
     <string name="importBookmarksFromGoogleCancelConfirmationDialogCancelImport">Cancelar importación</string>
     <string name="importBookmarksFromGoogleCancelConfirmationDialogContinue">Continuar</string>
     <string name="importBookmarksFromGoogleSuccessBookmarksCount" instruction="Placeholder is the number of bookmarks that were imported">Marcadores: %1$d</string>
-    <string name="importBookmarksSuccessTitle">@string/importToOrbit</string>
+    <string name="importBookmarksSuccessTitle">@string/importToDuckDuckGo</string>
     <string name="importBookmarksFinalDoneButton">Cerrar</string>
-    <string name="importBookmarksErrorTitle">@string/importToOrbit</string>
+    <string name="importBookmarksErrorTitle">@string/importToDuckDuckGo</string>
     <string name="importBookmarksErrorGenericMessage">Se ha producido un error</string>
     <string name="importBookmarksErrorGenericMessageSecondary">Asegúrate de estar conectado a Internet y vuelve a intentarlo.</string>
 

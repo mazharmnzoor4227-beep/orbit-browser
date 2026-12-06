@@ -318,9 +318,9 @@
     <string name="importBookmarksFromGoogleCancelConfirmationDialogCancelImport">Prekliči uvoz</string>
     <string name="importBookmarksFromGoogleCancelConfirmationDialogContinue">Nadaljuj</string>
     <string name="importBookmarksFromGoogleSuccessBookmarksCount" instruction="Placeholder is the number of bookmarks that were imported">Zaznamki: %1$d</string>
-    <string name="importBookmarksSuccessTitle">@string/importToOrbit</string>
+    <string name="importBookmarksSuccessTitle">@string/importToDuckDuckGo</string>
     <string name="importBookmarksFinalDoneButton">Zapri</string>
-    <string name="importBookmarksErrorTitle">@string/importToOrbit</string>
+    <string name="importBookmarksErrorTitle">@string/importToDuckDuckGo</string>
     <string name="importBookmarksErrorGenericMessage">Nekaj je šlo narobe</string>
     <string name="importBookmarksErrorGenericMessageSecondary">Prepričajte se, da je vzpostavljena povezava z internetom, in poskusite znova.</string>
 

@@ -306,9 +306,9 @@
     <string name="importBookmarksFromGoogleCancelConfirmationDialogCancelImport">Importálás megszakítása</string>
     <string name="importBookmarksFromGoogleCancelConfirmationDialogContinue">Folytatás</string>
     <string name="importBookmarksFromGoogleSuccessBookmarksCount" instruction="Placeholder is the number of bookmarks that were imported">%1$d könyvjelző</string>
-    <string name="importBookmarksSuccessTitle">@string/importToOrbit</string>
+    <string name="importBookmarksSuccessTitle">@string/importToDuckDuckGo</string>
     <string name="importBookmarksFinalDoneButton">Bezárás</string>
-    <string name="importBookmarksErrorTitle">@string/importToOrbit</string>
+    <string name="importBookmarksErrorTitle">@string/importToDuckDuckGo</string>
     <string name="importBookmarksErrorGenericMessage">Hiba történt</string>
     <string name="importBookmarksErrorGenericMessageSecondary">Kérlek, győződj meg róla, hogy csatlakozol az internethez, és próbáld újra.</string>
 

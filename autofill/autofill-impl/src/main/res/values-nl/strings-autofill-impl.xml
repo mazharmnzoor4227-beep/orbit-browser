@@ -306,9 +306,9 @@
     <string name="importBookmarksFromGoogleCancelConfirmationDialogCancelImport">Importeren annuleren</string>
     <string name="importBookmarksFromGoogleCancelConfirmationDialogContinue">Doorgaan</string>
     <string name="importBookmarksFromGoogleSuccessBookmarksCount" instruction="Placeholder is the number of bookmarks that were imported">Bladwijzers: %1$d</string>
-    <string name="importBookmarksSuccessTitle">@string/importToOrbit</string>
+    <string name="importBookmarksSuccessTitle">@string/importToDuckDuckGo</string>
     <string name="importBookmarksFinalDoneButton">Sluiten</string>
-    <string name="importBookmarksErrorTitle">@string/importToOrbit</string>
+    <string name="importBookmarksErrorTitle">@string/importToDuckDuckGo</string>
     <string name="importBookmarksErrorGenericMessage">Er is iets misgegaan</string>
     <string name="importBookmarksErrorGenericMessageSecondary">Controleer of je verbinding hebt met internet en probeer het opnieuw.</string>
 

@@ -318,9 +318,9 @@
     <string name="importBookmarksFromGoogleCancelConfirmationDialogCancelImport">Zrušiť import</string>
     <string name="importBookmarksFromGoogleCancelConfirmationDialogContinue">Pokračovať</string>
     <string name="importBookmarksFromGoogleSuccessBookmarksCount" instruction="Placeholder is the number of bookmarks that were imported">Záložky: %1$d</string>
-    <string name="importBookmarksSuccessTitle">@string/importToOrbit</string>
+    <string name="importBookmarksSuccessTitle">@string/importToDuckDuckGo</string>
     <string name="importBookmarksFinalDoneButton">Zatvoriť</string>
-    <string name="importBookmarksErrorTitle">@string/importToOrbit</string>
+    <string name="importBookmarksErrorTitle">@string/importToDuckDuckGo</string>
     <string name="importBookmarksErrorGenericMessage">Vyskytla sa chyba</string>
     <string name="importBookmarksErrorGenericMessageSecondary">Uisti sa, že si pripojený na internet a skús to znova.</string>
 

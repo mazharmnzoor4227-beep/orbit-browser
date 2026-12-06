@@ -318,9 +318,9 @@
     <string name="importBookmarksFromGoogleCancelConfirmationDialogCancelImport">Atšaukti importavimą</string>
     <string name="importBookmarksFromGoogleCancelConfirmationDialogContinue">Tęsti</string>
     <string name="importBookmarksFromGoogleSuccessBookmarksCount" instruction="Placeholder is the number of bookmarks that were imported">Žymės: %1$d</string>
-    <string name="importBookmarksSuccessTitle">@string/importToOrbit</string>
+    <string name="importBookmarksSuccessTitle">@string/importToDuckDuckGo</string>
     <string name="importBookmarksFinalDoneButton">Uždaryti</string>
-    <string name="importBookmarksErrorTitle">@string/importToOrbit</string>
+    <string name="importBookmarksErrorTitle">@string/importToDuckDuckGo</string>
     <string name="importBookmarksErrorGenericMessage">Įvyko klaida</string>
     <string name="importBookmarksErrorGenericMessageSecondary">Įsitikinkite, kad esate prisijungę prie interneto, ir bandykite dar kartą.</string>
 

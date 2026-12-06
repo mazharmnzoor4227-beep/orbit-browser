@@ -306,9 +306,9 @@
     <string name="importBookmarksFromGoogleCancelConfirmationDialogCancelImport">İçe Aktarmayı İptal Et</string>
     <string name="importBookmarksFromGoogleCancelConfirmationDialogContinue">Devam et</string>
     <string name="importBookmarksFromGoogleSuccessBookmarksCount" instruction="Placeholder is the number of bookmarks that were imported">Yer işaretleri: %1$d</string>
-    <string name="importBookmarksSuccessTitle">@string/importToOrbit</string>
+    <string name="importBookmarksSuccessTitle">@string/importToDuckDuckGo</string>
     <string name="importBookmarksFinalDoneButton">Kapat</string>
-    <string name="importBookmarksErrorTitle">@string/importToOrbit</string>
+    <string name="importBookmarksErrorTitle">@string/importToDuckDuckGo</string>
     <string name="importBookmarksErrorGenericMessage">Bir hata oluştu</string>
     <string name="importBookmarksErrorGenericMessageSecondary">Lütfen internete bağlı olduğunuzdan emin olun ve tekrar deneyin.</string>
 

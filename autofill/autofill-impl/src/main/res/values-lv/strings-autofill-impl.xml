@@ -312,9 +312,9 @@
     <string name="importBookmarksFromGoogleCancelConfirmationDialogCancelImport">Atcelt importu</string>
     <string name="importBookmarksFromGoogleCancelConfirmationDialogContinue">Turpināt</string>
     <string name="importBookmarksFromGoogleSuccessBookmarksCount" instruction="Placeholder is the number of bookmarks that were imported">Grāmatzīmes: %1$d</string>
-    <string name="importBookmarksSuccessTitle">@string/importToOrbit</string>
+    <string name="importBookmarksSuccessTitle">@string/importToDuckDuckGo</string>
     <string name="importBookmarksFinalDoneButton">Aizvērt</string>
-    <string name="importBookmarksErrorTitle">@string/importToOrbit</string>
+    <string name="importBookmarksErrorTitle">@string/importToDuckDuckGo</string>
     <string name="importBookmarksErrorGenericMessage">Kaut kas notika nepareizi</string>
     <string name="importBookmarksErrorGenericMessageSecondary">Lūdzu, pārliecinies, vai esi izveidojis savienojumu ar internetu, un mēģini vēlreiz.</string>
 
