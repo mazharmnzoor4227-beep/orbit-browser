@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  ~ Copyright (c) 2022 DuckDuckGo
+  ~ Copyright (c) 2022 Orbit
   ~
   ~ Licensed under the Apache License, Version 2.0 (the "License");
   ~ you may not use this file except in compliance with the License.
@@ -17,11 +17,11 @@
 <!-- smartling.entity_escaping = false -->
 <!-- smartling.instruction_attributes = instruction -->
 <resources>
-    <string name="macos_app">DuckDuckGo rakendus Macile</string>
-    <string name="macos_title">Hangi DuckDuckGo for Mac!</string>
+    <string name="macos_app">Orbit rakendus Macile</string>
+    <string name="macos_title">Hangi Orbit for Mac!</string>
 
     <string name="macos_share_title">Jaga linki</string>
-    <string name="macos_description_text">DuckDuckGo for Mac on täpselt nii kiire kui vaja, ootuspäraste brauserifunktsioonidega ja meie tippklassi privaatsuselementidest tulvil.\n\nAva oma Macis:</string>
+    <string name="macos_description_text">Orbit for Mac on täpselt nii kiire kui vaja, ootuspäraste brauserifunktsioonidega ja meie tippklassi privaatsuselementidest tulvil.\n\nAva oma Macis:</string>
     <string name="macos_description_link">duckduckgo.com/mac</string>
     <string name="macos_share_text">Kas oled valmis Macis privaatselt sirvima?\n\nAllalaadimiseks ava oma Macis järgmine URL:\nhttps://duckduckgo.com/mac?origin=funnel_browser_android_settings</string>
 

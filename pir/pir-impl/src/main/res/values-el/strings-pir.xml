@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  ~ Copyright (c) 2026 DuckDuckGo
+  ~ Copyright (c) 2026 Orbit
   ~
   ~ Licensed under the Apache License, Version 2.0 (the "License");
   ~ you may not use this file except in compliance with the License.
@@ -17,6 +17,6 @@
 <!-- smartling.entity_escaping = false -->
 <!-- smartling.instruction_attributes = instruction -->
 <resources>
-    <string name="pirTitle">Ενεργοποιήστε τη συνδρομή DuckDuckGo στον υπολογιστή για να ρυθμίσετε το Personal Information Removal</string>
-    <string name="pirDescription">Στο πρόγραμμα περιήγησης DuckDuckGo για υπολογιστές, μεταβείτε στις επιλογές <b>Ρυθμίσεις &gt; Εγγραφή στο DuckDuckGo</b> και κάντε κλικ στην επιλογή <b>Έχω συνδρομή</b> για να ξεκινήσετε.</string>
+    <string name="pirTitle">Ενεργοποιήστε τη συνδρομή Orbit στον υπολογιστή για να ρυθμίσετε το Personal Information Removal</string>
+    <string name="pirDescription">Στο πρόγραμμα περιήγησης Orbit για υπολογιστές, μεταβείτε στις επιλογές <b>Ρυθμίσεις &gt; Εγγραφή στο Orbit</b> και κάντε κλικ στην επιλογή <b>Έχω συνδρομή</b> για να ξεκινήσετε.</string>
 </resources>

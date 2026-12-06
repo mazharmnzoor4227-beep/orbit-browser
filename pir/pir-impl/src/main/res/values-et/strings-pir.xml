@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  ~ Copyright (c) 2026 DuckDuckGo
+  ~ Copyright (c) 2026 Orbit
   ~
   ~ Licensed under the Apache License, Version 2.0 (the "License");
   ~ you may not use this file except in compliance with the License.
@@ -17,6 +17,6 @@
 <!-- smartling.entity_escaping = false -->
 <!-- smartling.instruction_attributes = instruction -->
 <resources>
-    <string name="pirTitle">Personal Information Removal\'i seadistamiseks aktiveeri arvutis DuckDuckGo tellimus</string>
-    <string name="pirDescription">Mine töölaua DuckDuckGo brauseris jaotisse <b>Seaded &gt; DuckDuckGo tellimus</b> ja klõpsa alustamiseks <b>Mul on tellimus</b>.</string>
+    <string name="pirTitle">Personal Information Removal\'i seadistamiseks aktiveeri arvutis Orbit tellimus</string>
+    <string name="pirDescription">Mine töölaua Orbit brauseris jaotisse <b>Seaded &gt; Orbit tellimus</b> ja klõpsa alustamiseks <b>Mul on tellimus</b>.</string>
 </resources>

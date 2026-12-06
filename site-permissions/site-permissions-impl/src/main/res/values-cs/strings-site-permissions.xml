@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  ~ Copyright (c) 2022 DuckDuckGo
+  ~ Copyright (c) 2022 Orbit
   ~
   ~ Licensed under the Apache License, Version 2.0 (the "License");
   ~ you may not use this file except in compliance with the License.
@@ -30,9 +30,9 @@
     <string name="sitePermissionsDialogRememberMeCheckBox">Zapamatovat mou volbu</string>
     <string name="preciseLocationDDGDialogSubtitle">Tvou anonymní polohu používáme jen k tomu, abychom ti mohli poskytovat lepší výsledky v tvojí blízkosti. Oprávnění k přístupu k poloze udělené jednotlivým webovým stránkám můžeš spravovat v Nastaveních.</string>
     <string name="preciseLocationSiteDialogSubtitle">Oprávnění k přístupu k poloze, která jste udělili jednotlivým webovým stránkám, můžete spravovat v Nastavení.</string>
-    <string name="systemPermissionDialogLocationDeniedTitle">Povolit DuckDuckGo žádat na tomto zařízení o přístup k poloze</string>
-    <string name="systemPermissionDialogLocationDeniedContent">Weby můžou používat tvoji polohu, jen když službě DuckDuckGo povolíš žádat o přístup.</string>
-    <string name="sitePermissionsLocationDeniedSnackBarMessage">Povolit DuckDuckGo žádat o přístup k poloze</string>
+    <string name="systemPermissionDialogLocationDeniedTitle">Povolit Orbit žádat na tomto zařízení o přístup k poloze</string>
+    <string name="systemPermissionDialogLocationDeniedContent">Weby můžou používat tvoji polohu, jen když službě Orbit povolíš žádat o přístup.</string>
+    <string name="sitePermissionsLocationDeniedSnackBarMessage">Povolit Orbit žádat o přístup k poloze</string>
 
     <!-- Site Permission -->
     <string name="settingsSitePermissions">Oprávnění webu</string>
@@ -45,20 +45,20 @@
     <string name="sitePermissionsDialogContent">Udělená oprávnění se dají změnit v nastaveních</string>
     <string name="sitePermissionsDialogDenyButton">Odmítnout</string>
     <string name="sitePermissionsDialogAllowButton">Povolit</string>
-    <string name="sitePermissionsCameraAndMicDeniedSnackBarMessage">Povolit DuckDuckGo žádat o přístup k fotoaparátu a mikrofonu</string>
-    <string name="sitePermissionsCameraDeniedSnackBarMessage">Povolit DuckDuckGo žádat o přístup k fotoaparátu</string>
-    <string name="sitePermissionsMicDeniedSnackBarMessage">Povolit DuckDuckGo žádat o přístup a mikrofonu</string>
+    <string name="sitePermissionsCameraAndMicDeniedSnackBarMessage">Povolit Orbit žádat o přístup k fotoaparátu a mikrofonu</string>
+    <string name="sitePermissionsCameraDeniedSnackBarMessage">Povolit Orbit žádat o přístup k fotoaparátu</string>
+    <string name="sitePermissionsMicDeniedSnackBarMessage">Povolit Orbit žádat o přístup a mikrofonu</string>
     <string name="sitePermissionsDeniedSnackBarAction">Povolit</string>
-    <string name="systemPermissionDialogCameraDeniedTitle">Povolit DuckDuckGo žádat na tomto zařízení o přístup k fotoaparátu</string>
-    <string name="systemPermissionDialogCameraDeniedContent">Weby můžou používat fotoaparát, jen když službě DuckDuckGo povolíš žádat o přístup.</string>
-    <string name="systemPermissionDialogAudioDeniedTitle">Povolit DuckDuckGo žádat na tomto zařízení o přístup k mikrofonu</string>
-    <string name="systemPermissionDialogAudioDeniedContent">Weby můžou používat mikrofon, jen když službě DuckDuckGo povolíš žádat o přístup.</string>
-    <string name="systemPermissionDialogCameraAndAudioDeniedTitle">Povolit DuckDuckGo žádat na tomto zařízení o přístup k fotoaparátu a mikrofonu</string>
-    <string name="systemPermissionDialogCameraAndAudioDeniedContent">Weby můžou používat tvůj fotoaparát a mikrofon, jen když službě DuckDuckGo povolíš žádat o přístup.</string>
+    <string name="systemPermissionDialogCameraDeniedTitle">Povolit Orbit žádat na tomto zařízení o přístup k fotoaparátu</string>
+    <string name="systemPermissionDialogCameraDeniedContent">Weby můžou používat fotoaparát, jen když službě Orbit povolíš žádat o přístup.</string>
+    <string name="systemPermissionDialogAudioDeniedTitle">Povolit Orbit žádat na tomto zařízení o přístup k mikrofonu</string>
+    <string name="systemPermissionDialogAudioDeniedContent">Weby můžou používat mikrofon, jen když službě Orbit povolíš žádat o přístup.</string>
+    <string name="systemPermissionDialogCameraAndAudioDeniedTitle">Povolit Orbit žádat na tomto zařízení o přístup k fotoaparátu a mikrofonu</string>
+    <string name="systemPermissionDialogCameraAndAudioDeniedContent">Weby můžou používat tvůj fotoaparát a mikrofon, jen když službě Orbit povolíš žádat o přístup.</string>
     <string name="systemPermissionsDeniedDialogPositiveButton">Otevřít nastavení</string>
     <string name="systemPermissionsDeniedDialogNegativeButton">Zrušit</string>
     <string name="duckAiMicPermissionDeniedSnackBarMessage">Pro hlasové funkce je potřeba povolit přístup k mikrofonu</string>
-    <string name="duckAiMicPermissionDeniedDialogTitle">DuckDuckGo potřebuje přístup k mikrofonu</string>
+    <string name="duckAiMicPermissionDeniedDialogTitle">Orbit potřebuje přístup k mikrofonu</string>
     <string name="duckAiMicPermissionDeniedDialogContent">Pokud chceš v Duck.ai používat hlasový chat, je potřeba povolit přístup k mikrofonu.</string>
 
     <string name="sitePermissionsSettingsDescription">Stránky, které navštívíš, můžou žádat o přístup k fotoaparátu, mikrofonu, softwaru DRM (Digital Rights Management) nebo k poloze tvého zařízení. Přístup mít nebudou, pokud jim ho výslovně nepovolíš.</string>
@@ -94,21 +94,21 @@
     <string name="sitePermissionsTieredDrmDialogSubtitle">Pokud to nepovolíš, může se stát, že nepůjdou přehrát videa na stránce, ale tento web nebude mít přístup k identifikátorům zařízení poskytovaným softwarem DRM.</string>
 
     <!-- Reminder dialog -->
-    <string name="sitePermissionsDialogChangePermissionsButton" instruction="Button opening the DuckDuckGo permission settings in the Android system settings app">Změnit oprávnění</string>
-    <string name="sitePermissionsTieredSystemDeniedLocationTitle">DuckDuckGo potřebuje přístup k poloze</string>
+    <string name="sitePermissionsDialogChangePermissionsButton" instruction="Button opening the Orbit permission settings in the Android system settings app">Změnit oprávnění</string>
+    <string name="sitePermissionsTieredSystemDeniedLocationTitle">Orbit potřebuje přístup k poloze</string>
     <string name="sitePermissionsTieredSystemDeniedLocationContent">Pokud chceš na tomto webu používat funkce polohy, je potřeba povolit přístup k poloze.</string>
-    <string name="sitePermissionsTieredSystemDeniedCameraTitle">DuckDuckGo potřebuje přístup k fotoaparátu</string>
+    <string name="sitePermissionsTieredSystemDeniedCameraTitle">Orbit potřebuje přístup k fotoaparátu</string>
     <string name="sitePermissionsTieredSystemDeniedCameraContent">Pokud chceš na tomto webu používat funkce fotoaparátu, je potřeba povolit přístup k fotoaparátu.</string>
-    <string name="sitePermissionsTieredSystemDeniedMicTitle">DuckDuckGo potřebuje přístup k mikrofonu</string>
+    <string name="sitePermissionsTieredSystemDeniedMicTitle">Orbit potřebuje přístup k mikrofonu</string>
     <string name="sitePermissionsTieredSystemDeniedMicContent">Pokud chceš na tomto webu používat funkce mikrofonu, je potřeba povolit přístup k mikrofonu.</string>
-    <string name="sitePermissionsTieredSystemDeniedCameraAndMicTitle">DuckDuckGo potřebuje přístup k fotoaparátu a mikrofonu</string>
+    <string name="sitePermissionsTieredSystemDeniedCameraAndMicTitle">Orbit potřebuje přístup k fotoaparátu a mikrofonu</string>
     <string name="sitePermissionsTieredSystemDeniedCameraAndMicContent">Pokud chceš na tomto webu používat funkce fotoaparátu a mikrofonu, je potřeba povolit přístup k fotoaparátu a mikrofonu.</string>
 
     <!-- Denial snackbar -->
-    <string name="sitePermissionsTieredLocationDeniedSnackBarMessage">DuckDuckGo nemohl sdílet polohu s tímto webem</string>
-    <string name="sitePermissionsTieredCameraDeniedSnackBarMessage">DuckDuckGo nemohl tomuto webu udělit přístup k fotoaparátu</string>
-    <string name="sitePermissionsTieredMicDeniedSnackBarMessage">DuckDuckGo nemohl tomuto webu udělit přístup k mikrofonu</string>
-    <string name="sitePermissionsTieredCameraAndMicDeniedSnackBarMessage">DuckDuckGo nemohlo tomuto webu udělit přístup k fotoaparátu a mikrofonu</string>
+    <string name="sitePermissionsTieredLocationDeniedSnackBarMessage">Orbit nemohl sdílet polohu s tímto webem</string>
+    <string name="sitePermissionsTieredCameraDeniedSnackBarMessage">Orbit nemohl tomuto webu udělit přístup k fotoaparátu</string>
+    <string name="sitePermissionsTieredMicDeniedSnackBarMessage">Orbit nemohl tomuto webu udělit přístup k mikrofonu</string>
+    <string name="sitePermissionsTieredCameraAndMicDeniedSnackBarMessage">Orbit nemohlo tomuto webu udělit přístup k fotoaparátu a mikrofonu</string>
 
     <!-- Permission settings redesign -->
     <string name="permissionSettingsAlwaysAllow" instruction="Permission setting option: the site gets the permission without asking">Vždy povolit</string>

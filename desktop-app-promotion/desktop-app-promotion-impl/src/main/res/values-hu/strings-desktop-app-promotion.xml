@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  ~ Copyright (c) 2026 DuckDuckGo
+  ~ Copyright (c) 2026 Orbit
   ~
   ~ Licensed under the Apache License, Version 2.0 (the "License");
   ~ you may not use this file except in compliance with the License.
@@ -17,9 +17,9 @@
 <!-- smartling.entity_escaping = false -->
 <!-- smartling.instruction_attributes = instruction -->
 <resources>
-    <string name="desktopAppPromotionToolbarTitle" instruction="Toolbar title of the screen promoting the DuckDuckGo desktop browser">Asztali böngésző letöltése</string>
+    <string name="desktopAppPromotionToolbarTitle" instruction="Toolbar title of the screen promoting the Orbit desktop browser">Asztali böngésző letöltése</string>
     <string name="desktopAppPromotionTitle">Védd a személyes adataidat Mac és Windows rendszeren is!</string>
-    <string name="desktopAppPromotionBody">A DuckDuckGo Mac vagy Windows rendszerre történő letöltéséhez látogass el ide:</string>
+    <string name="desktopAppPromotionBody">A Orbit Mac vagy Windows rendszerre történő letöltéséhez látogass el ide:</string>
     <string name="desktopAppPromotionUrl" instruction="The download URL shown on screen; not a full link">duckduckgo.com/browser</string>
     <string name="desktopAppPromotionShareDownloadLink">Letöltési link megosztása</string>
     <string name="desktopAppPromotionNoThanks">Nem, köszönöm</string>

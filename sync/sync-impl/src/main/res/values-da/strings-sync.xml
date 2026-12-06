@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  ~ Copyright (c) 2021 DuckDuckGo
+  ~ Copyright (c) 2021 Orbit
   ~
   ~ Licensed under the Apache License, Version 2.0 (the "License");
   ~ you may not use this file except in compliance with the License.
@@ -36,10 +36,10 @@
     <string name="sync_pdf_description">Gendannelseskoden giver dig mulighed for at synkronisere dine adgangskoder, data til automatisk udfyldning og Duck.ai-chats på tværs af flere enheder og gendanne dine synkroniserede data, hvis du mister adgangen til en enhed.</string>
     <string name="sync_code_box_title">Opbevar disse oplysninger sikkert.</string>
     <string name="sync_instructions_title">Hvordan fungerer denne kode?</string>
-    <string name="sync_instructions_step1">Åbn DuckDuckGo på den enhed, du vil synkronisere, og gå til Sync &amp; Backup i Indstillinger.</string>
+    <string name="sync_instructions_step1">Åbn Orbit på den enhed, du vil synkronisere, og gå til Sync &amp; Backup i Indstillinger.</string>
     <string name="sync_instructions_step2">Vælg Synkronisér med en anden enhed, og scan QR-koden eller indtast tekstkoden.</string>
     <string name="sync_instructions_step3">Synkroniseringen aktiveres, og du har igen adgang til alle dine data.</string>
-    <string name="sync_pdf_retention_notice">Hvis du ikke bruger en DuckDuckGo-browser med Sync &amp; Backup slået til i mere end 18 måneder, bliver dine data slettet fra serveren og kan ikke gendannes.</string>
+    <string name="sync_pdf_retention_notice">Hvis du ikke bruger en Orbit-browser med Sync &amp; Backup slået til i mere end 18 måneder, bliver dine data slettet fra serveren og kan ikke gendannes.</string>
     <string name="edit_device_dialog_hint">Enhedens navn</string>
     <string name="sync_code_copied_message">Gendannelseskode kopieret</string>
     <string name="sync_general_error">Noget gik galt</string>
@@ -75,10 +75,10 @@
     <string name="syncPromoSecondaryButton">Nej tak</string>
 
     <!-- Sync get apps on other platforms -->
-    <string name="syncGetAppsOnOtherPlatforms">Få DuckDuckGo på andre enheder</string>
-    <string name="syncGetAppsOnOtherPlatformsTitle">Få DuckDuckGo på andre enheder for at synkronisere med denne</string>
-    <string name="syncGetAppsOnOtherPlatformsActivityTitle">Hent DuckDuckGo</string>
-    <string name="syncGetAppsOnOtherPlatformInstruction" instruction="A URL will be shown after this string">For at downloade DuckDuckGo på en computer eller en anden mobilenhed, skal du gå til:</string>
+    <string name="syncGetAppsOnOtherPlatforms">Få Orbit på andre enheder</string>
+    <string name="syncGetAppsOnOtherPlatformsTitle">Få Orbit på andre enheder for at synkronisere med denne</string>
+    <string name="syncGetAppsOnOtherPlatformsActivityTitle">Hent Orbit</string>
+    <string name="syncGetAppsOnOtherPlatformInstruction" instruction="A URL will be shown after this string">For at downloade Orbit på en computer eller en anden mobilenhed, skal du gå til:</string>
     <string name="syncGetAppsOnOtherPlatformInstructionUrl" translatable="false">duckduckgo.com/app</string>
     <string name="syncGetAppsOnOtherPlatformInstructionUrlDownloadButton">Del downloadlink</string>
     <string name="syncGetAppsOnOtherPlatformInstructionUrlLinkCopied" instruction="This is shown after the user taps on the link, to confirm it was copied to their device clipboard">Link kopieret</string>
@@ -95,28 +95,28 @@
 
     <!-- Get Desktop Browser -->
     <string name="getDesktopBrowserSettingItemTitle">Hent browser til computeren</string>
-    <string name="getDesktopBrowserSettingItemSubtitleTitle">DuckDuckGo til Mac og Windows</string>
+    <string name="getDesktopBrowserSettingItemSubtitleTitle">Orbit til Mac og Windows</string>
 
     <!-- Chat sync promo -->
     <string name="sync_chat_promo_banner_title">Få adgang til dine chats på tværs af dine enheder ved hjælp af Sync &amp; Backup.</string>
     <string name="sync_chat_promo_banner_cta_title">Synkroniser med en anden enhed</string>
     <string name="sync_chat_bottom_sheet_title">Lad os synkronisere dine chats på tværs af dine enheder!</string>
-    <string name="sync_chat_bottom_sheet_description">Find QR-koden i DuckDuckGo-appen på din anden enhed ved at gå til Indstillinger › Sync &amp; Backup › Synkroniser med en anden enhed.</string>
+    <string name="sync_chat_bottom_sheet_description">Find QR-koden i Orbit-appen på din anden enhed ved at gå til Indstillinger › Sync &amp; Backup › Synkroniser med en anden enhed.</string>
     <string name="sync_chat_bottom_sheet_positive">Scan QR-kode</string>
     <string name="sync_chat_bottom_sheet_negative">Ikke nu</string>
 
     <!-- v2 consent-dialog data-access copy (kind-specific; shared by joiner & host) -->
-    <string name="sync_v2_confirmation_message_ddg" instruction="Placeholder is a peer device name, e.g. Samsung S23.">\"%1$s\" vil kunne tilgå dine synkroniserede DuckDuckGo-adgangskoder, autofyldningsdata og Duck.ai-chats.</string>
+    <string name="sync_v2_confirmation_message_ddg" instruction="Placeholder is a peer device name, e.g. Samsung S23.">\"%1$s\" vil kunne tilgå dine synkroniserede Orbit-adgangskoder, autofyldningsdata og Duck.ai-chats.</string>
     <string name="sync_v2_confirmation_message_3p" instruction="Placeholder is a peer device name, e.g. Samsung S23.">\"%1$s\" vil kunne tilgå dine synkroniserede Duck.ai-chats.</string>
-    <string name="sync_v2_confirmation_message_unknown_peer_ddg">Den anden enhed vil kunne tilgå dine synkroniserede DuckDuckGo-adgangskoder, autofyldningsdata og Duck.ai-chats.</string>
+    <string name="sync_v2_confirmation_message_unknown_peer_ddg">Den anden enhed vil kunne tilgå dine synkroniserede Orbit-adgangskoder, autofyldningsdata og Duck.ai-chats.</string>
     <string name="sync_v2_confirmation_message_unknown_peer_3p">Den anden enhed vil kunne tilgå dine synkroniserede Duck.ai-chats.</string>
 
     <!-- v2 pairing terminal-outcome copy (interim, English-only). Spec 2026-06-17 (title-primary). -->
     <string name="sync_v2_error_pairing_failed">Synkroniseringen mislykkedes.</string>
     <string name="sync_v2_error_pairing_rejected">Synkronisering annulleret fra din anden enhed.</string>
     <string name="sync_v2_error_pairing_canceled">Synkronisering annulleret.</string>
-    <string name="sync_v2_error_upgrade_required">Opdatér DuckDuckGo-browseren, og prøv igen.</string>
-    <string name="sync_v2_error_third_party_already_upgraded">Synkronisér denne enhed fra en allerede tilsluttet DuckDuckGo-browser på en anden enhed</string>
+    <string name="sync_v2_error_upgrade_required">Opdatér Orbit-browseren, og prøv igen.</string>
+    <string name="sync_v2_error_third_party_already_upgraded">Synkronisér denne enhed fra en allerede tilsluttet Orbit-browser på en anden enhed</string>
     <string name="sync_v2_error_try_again">Prøv igen.</string>
     <string name="sync_v2_error_got_it">Forstået</string>
     <string name="sync_v2_already_paired_title">Allerede synkroniseret.</string>
@@ -125,10 +125,10 @@
     <!-- Simplified Sync -->
 
     <!-- Sync settings screen: header -->
-    <string name="sync_simplified_settings_header_headline_disabled">Hold DuckDuckGo synkroniseret!</string>
-    <string name="sync_simplified_settings_header_headline_enabled">DuckDuckGo er synkroniseret.</string>
-    <string name="sync_simplified_settings_header_body_disabled">Synkroniser og sikkerhedskopier dine data til automatisk udfyldning og bogmærker, end-to-end-krypteret på tværs af dine DuckDuckGo-apps.</string>
-    <string name="sync_simplified_settings_header_body_disabled_with_duck_ai">Synkroniser og sikkerhedskopier dine data til automatisk udfyldning, bogmærker og Duck.ai- chats, end-to-end-krypteret på tværs af dine DuckDuckGo- apps.</string>
+    <string name="sync_simplified_settings_header_headline_disabled">Hold Orbit synkroniseret!</string>
+    <string name="sync_simplified_settings_header_headline_enabled">Orbit er synkroniseret.</string>
+    <string name="sync_simplified_settings_header_body_disabled">Synkroniser og sikkerhedskopier dine data til automatisk udfyldning og bogmærker, end-to-end-krypteret på tværs af dine Orbit-apps.</string>
+    <string name="sync_simplified_settings_header_body_disabled_with_duck_ai">Synkroniser og sikkerhedskopier dine data til automatisk udfyldning, bogmærker og Duck.ai- chats, end-to-end-krypteret på tværs af dine Orbit- apps.</string>
     <string name="sync_simplified_settings_header_body_enabled">Dine bogmærker og data til automatisk udfyldning synkroniseres og sikkerhedskopieres med end-to-end-kryptering.</string>
     <string name="sync_simplified_settings_header_body_enabled_with_duck_ai">Dine bogmærker, data til automatisk udfyldning og Duck.ai- chats synkroniseres og sikkerhedskopieres med end-to-end-kryptering.</string>
 
@@ -146,7 +146,7 @@
     <string name="sync_simplified_settings_bookmarks_section_header">Bogmærker</string>
     <string name="sync_simplified_settings_recovery_section_header">Gendannelse</string>
     <string name="sync_simplified_settings_restore_on_reinstall_item">Gendan ved geninstallation af appen</string>
-    <string name="sync_simplified_settings_restore_on_reinstall_item_hint">Hvis du geninstallerer DuckDuckGo-appen, spørger vi, om du vil gendanne dine data på denne enhed.</string>
+    <string name="sync_simplified_settings_restore_on_reinstall_item_hint">Hvis du geninstallerer Orbit-appen, spørger vi, om du vil gendanne dine data på denne enhed.</string>
     <string name="sync_simplified_settings_copy_recovery_code_item">Kopiér din gendannelseskode</string>
     <string name="sync_simplified_settings_download_recovery_code_item">Download din gendannelseskode</string>
     <string name="sync_simplified_settings_download_recovery_code_item_hint">Brug denne kode til at gendanne dine data, hvis du mister adgang til denne enhed – opbevar den sikkert.</string>
@@ -158,7 +158,7 @@
     <!-- Sync settings screen: both states -->
     <string name="sync_simplified_settings_notify_me_title">Notifikationer er deaktiveret</string>
     <string name="sync_simplified_settings_notify_me_body">Få besked, hvis Sync &amp; Backup støder på en fejl.</string>
-    <string name="sync_simplified_settings_get_other_devices_item">Få DuckDuckGo på andre enheder</string>
+    <string name="sync_simplified_settings_get_other_devices_item">Få Orbit på andre enheder</string>
     <string name="sync_simplified_settings_get_desktop_browser_item">Hent browser til computeren</string>
 
     <!-- Sync settings screen: delete server data dialog -->
@@ -213,18 +213,18 @@
 
     <!-- Scanner screen: camera tab -->
     <string name="sync_simplified_scanner_camera_header_headline">Scan QR- kode for at synkronisere</string>
-    <string name="sync_simplified_scanner_camera_header_body">Åbn <annotation type="icon">￼</annotation> <b><annotation type="highlight">DuckDuckGo til computer</annotation></b>\n<annotation type="gap">\n</annotation>og gå til <annotation type="highlight">Sync &amp; Backup</annotation> › <annotation type="highlight">Synkroniser med  en anden enhed</annotation></string>
-    <string name="sync_simplified_scanner_camera_header_body_pairing_url_v2" instruction="Placeholder is a short web address like duck.com/pair">Åbn <annotation type="icon">￼</annotation> <b><annotation type="highlight">DuckDuckGo til computer</annotation></b>\n<annotation type="gap">\n</annotation>gå til <b><annotation type="url">%1$s</annotation></b> for at få QR-koden.</string>
+    <string name="sync_simplified_scanner_camera_header_body">Åbn <annotation type="icon">￼</annotation> <b><annotation type="highlight">Orbit til computer</annotation></b>\n<annotation type="gap">\n</annotation>og gå til <annotation type="highlight">Sync &amp; Backup</annotation> › <annotation type="highlight">Synkroniser med  en anden enhed</annotation></string>
+    <string name="sync_simplified_scanner_camera_header_body_pairing_url_v2" instruction="Placeholder is a short web address like duck.com/pair">Åbn <annotation type="icon">￼</annotation> <b><annotation type="highlight">Orbit til computer</annotation></b>\n<annotation type="gap">\n</annotation>gå til <b><annotation type="url">%1$s</annotation></b> for at få QR-koden.</string>
     <string name="sync_simplified_scanner_camera_primary_button_v2">Forstået</string>
-    <string name="sync_simplified_scanner_no_permission_headline_v2">DuckDuckGo skal have adgang til dit kamera.</string>
+    <string name="sync_simplified_scanner_no_permission_headline_v2">Orbit skal have adgang til dit kamera.</string>
     <string name="sync_simplified_scanner_no_permission_body_v2">Der kræves kameratilladelse for at scanne QR-koden.</string>
     <string name="sync_simplified_scanner_no_permission_primary_button_v2">Skift tilladelser</string>
     <string name="sync_simplified_scanner_no_hardware_headline">Kameraet er ikke tilgængeligt</string>
 
     <!-- Scanner screen: manual entry tab -->
     <string name="sync_simplified_scanner_manual_entry_header_headline">Indtast synkroniseringskoden</string>
-    <string name="sync_simplified_scanner_manual_entry_header_body">Åbn din anden <annotation type="icon">￼</annotation> <b><annotation type="highlight">DuckDuckGo -app</annotation></b>\n<annotation type="gap">\n</annotation>Gå til <annotation type="highlight">Sync &amp; Backup</annotation> › <annotation type="highlight">Synkroniser med en anden enhed</annotation> › <annotation type="highlight">Kopiér tekstkode</annotation></string>
-    <string name="sync_simplified_scanner_manual_entry_header_body_pairing_url" instruction="Placeholder is a short web address like duck.com/pair">Åbn en anden <annotation type="icon">￼</annotation> <b><annotation type="highlight">DuckDuckGo-app</annotation></b>\n<annotation type="gap">\n</annotation>gå til <b><annotation type="url">%1$s</annotation></b> og kopiér tekstkoden.</string>
+    <string name="sync_simplified_scanner_manual_entry_header_body">Åbn din anden <annotation type="icon">￼</annotation> <b><annotation type="highlight">Orbit -app</annotation></b>\n<annotation type="gap">\n</annotation>Gå til <annotation type="highlight">Sync &amp; Backup</annotation> › <annotation type="highlight">Synkroniser med en anden enhed</annotation> › <annotation type="highlight">Kopiér tekstkode</annotation></string>
+    <string name="sync_simplified_scanner_manual_entry_header_body_pairing_url" instruction="Placeholder is a short web address like duck.com/pair">Åbn en anden <annotation type="icon">￼</annotation> <b><annotation type="highlight">Orbit-app</annotation></b>\n<annotation type="gap">\n</annotation>gå til <b><annotation type="url">%1$s</annotation></b> og kopiér tekstkoden.</string>
     <string name="sync_simplified_scanner_manual_entry_example_code_label">Eksempelkode:</string>
     <string name="sync_simplified_scanner_manual_entry_primary_button">Indsæt synkroniseringskode</string>
     <string name="sync_simplified_scanner_manual_entry_invalid_code_message">Beklager, den indsatte kode er ugyldig.</string>
@@ -232,8 +232,8 @@
     <!-- QR Code screen -->
     <string name="sync_simplified_qr_code_screen_title">QR-kode</string>
     <string name="sync_simplified_qr_code_header_headline">Scan fra en anden enhed</string>
-    <string name="sync_simplified_qr_code_header_body">På en anden enhed skal du åbne <annotation type="icon"> </annotation> <b><annotation type="highlight">DuckDuckGo</annotation></b>\n<annotation type="gap">\n</annotation>og gå til <annotation type="highlight">Sync &amp; Backup</annotation> › <annotation type="highlight">Synkroniser med en anden enhed</annotation> og scan denne kode:</string>
-    <string name="sync_simplified_qr_code_header_body_pairing_url" instruction="Placeholder is a short web address like duck.com/pair">Åbn en anden <annotation type="icon">￼</annotation> <b><annotation type="highlight">DuckDuckGo</annotation></b>\n<annotation type="gap">\n</annotation>gå til <b><annotation type="url">%1$s</annotation></b> og scan denne kode:</string>
+    <string name="sync_simplified_qr_code_header_body">På en anden enhed skal du åbne <annotation type="icon"> </annotation> <b><annotation type="highlight">Orbit</annotation></b>\n<annotation type="gap">\n</annotation>og gå til <annotation type="highlight">Sync &amp; Backup</annotation> › <annotation type="highlight">Synkroniser med en anden enhed</annotation> og scan denne kode:</string>
+    <string name="sync_simplified_qr_code_header_body_pairing_url" instruction="Placeholder is a short web address like duck.com/pair">Åbn en anden <annotation type="icon">￼</annotation> <b><annotation type="highlight">Orbit</annotation></b>\n<annotation type="gap">\n</annotation>gå til <b><annotation type="url">%1$s</annotation></b> og scan denne kode:</string>
     <string name="sync_simplified_qr_code_copy_button">Kopiér tekstkode</string>
     <string name="sync_simplified_qr_code_share_button">Del</string>
     <string name="sync_simplified_qr_code_copied_message">Gendannelseskode er kopieret</string>
@@ -263,7 +263,7 @@
     <string name="sync_simplified_recovery_code_label">Gendannelseskode</string>
     <string name="sync_simplified_recovery_code_download_button">Download din gendannelseskode</string>
     <string name="sync_simplified_recovery_code_restore_on_reinstall_item">Gendan ved geninstallation af appen</string>
-    <string name="sync_simplified_recovery_code_restore_on_reinstall_item_hint">Hvis du geninstallerer DuckDuckGo-appen, spørger vi, om du vil gendanne dine data på denne enhed.</string>
+    <string name="sync_simplified_recovery_code_restore_on_reinstall_item_hint">Hvis du geninstallerer Orbit-appen, spørger vi, om du vil gendanne dine data på denne enhed.</string>
     <string name="sync_simplified_recovery_code_primary_button">Færdig</string>
     <string name="sync_simplified_recovery_code_copied_message">Gendannelseskode er kopieret</string>
     <string name="sync_simplified_recovery_code_storage_permission_message">Download af gendannelses-PDF kræver lagringstilladelse</string>
@@ -299,7 +299,7 @@
 
     <!-- Deep link setup: confirmation dialog and device-auth prompt, shown on the settings screen when an inbound sync pairing link is opened -->
     <string name="sync_simplified_deep_link_confirmation_dialog_title">Synkroniser ny enhed?</string>
-    <string name="sync_simplified_deep_link_confirmation_dialog_body" instruction="Placeholder is a device name. e.g., Samsung S23">\"%1$s\" vil kunne få adgang til dine synkroniserede DuckDuckGo-data.</string>
+    <string name="sync_simplified_deep_link_confirmation_dialog_body" instruction="Placeholder is a device name. e.g., Samsung S23">\"%1$s\" vil kunne få adgang til dine synkroniserede Orbit-data.</string>
     <string name="sync_simplified_deep_link_confirmation_dialog_primary_button">Synkroniser nu</string>
     <string name="sync_simplified_deep_link_confirmation_dialog_secondary_button">Annuller</string>
     <string name="sync_simplified_deep_link_auth_prompt_title">Opsætning af Sync &amp; Backup</string>
@@ -328,8 +328,8 @@
     <!-- Multi-device Sync promo on bookmarks screen -->
     <string name="sync_bookmarks_multi_device_promo_title">Synkroniser bogmærker med din computer-app også?</string>
     <string name="sync_bookmarks_multi_device_promo_message">Sync &amp; Backup er aktiveret på denne enhed.</string>
-    <string name="sync_bookmarks_multi_device_promo_primary_button" instruction="Button that starts connecting this device to the DuckDuckGo desktop app with Sync &amp; Backup">Opret forbindelse</string>
-    <string name="sync_bookmarks_multi_device_promo_secondary_button" instruction="Button that opens a page about getting the DuckDuckGo desktop app">Hent App</string>
+    <string name="sync_bookmarks_multi_device_promo_primary_button" instruction="Button that starts connecting this device to the Orbit desktop app with Sync &amp; Backup">Opret forbindelse</string>
+    <string name="sync_bookmarks_multi_device_promo_secondary_button" instruction="Button that opens a page about getting the Orbit desktop app">Hent App</string>
 
     <!-- Sync promo in bookmark added dialog -->
     <string name="sync_bookmark_added_set_up_promo_title">Synkroniser og sikkerhedskopier bogmærker</string>
@@ -356,8 +356,8 @@
     <!-- Multi-device Sync promo on passwords screen -->
     <string name="sync_passwords_multi_device_promo_title">Synkroniser adgangskoder med din computer-app også?</string>
     <string name="sync_passwords_multi_device_promo_message">Sync &amp; Backup er aktiveret på denne enhed.</string>
-    <string name="sync_passwords_multi_device_promo_primary_button" instruction="Button that starts connecting this device to the DuckDuckGo desktop app with Sync &amp; Backup">Opret forbindelse</string>
-    <string name="sync_passwords_multi_device_promo_secondary_button" instruction="Button that opens a page about getting the DuckDuckGo desktop app">Hent App</string>
+    <string name="sync_passwords_multi_device_promo_primary_button" instruction="Button that starts connecting this device to the Orbit desktop app with Sync &amp; Backup">Opret forbindelse</string>
+    <string name="sync_passwords_multi_device_promo_secondary_button" instruction="Button that opens a page about getting the Orbit desktop app">Hent App</string>
 
     <!-- Device Activity and new synced device alerts -->
     <string name="syncAuditLogTitle" instruction="Title of a screen, and of a section in Sync settings, that lists the devices that synced with or were removed from this Sync account">Enhedsaktivitet</string>
@@ -411,7 +411,7 @@
     <string name="syncNewLoginNotificationsTitle" instruction="Label of a switch in Sync settings. When it is on, the app shows a notification when a new device syncs with this account">Giv besked om nye forbindelser</string>
     <string name="syncNewLoginNotificationsDescription">Få besked, hver gang en ny enhed føjes til Sync &amp; Backup.</string>
     <string name="syncNewLoginNotificationsEnable">Aktivér notifikationer</string>
-    <string name="syncNewLoginNotificationsSettingsDialogTitle">Kræver tilladelse til notifikationer for DuckDuckGo</string>
-    <string name="syncNewLoginNotificationsSettingsDialogMessage">Aktivér notifikationer for DuckDuckGo i systemets Indstillinger for at slå notifikationer om nye enheder til.</string>
+    <string name="syncNewLoginNotificationsSettingsDialogTitle">Kræver tilladelse til notifikationer for Orbit</string>
+    <string name="syncNewLoginNotificationsSettingsDialogMessage">Aktivér notifikationer for Orbit i systemets Indstillinger for at slå notifikationer om nye enheder til.</string>
     <string name="syncNewLoginNotificationsSettingsDialogConfirm">Gå til Indstillinger …</string>
 </resources>

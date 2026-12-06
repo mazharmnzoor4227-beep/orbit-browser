@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  ~ Copyright (c) 2026 DuckDuckGo
+  ~ Copyright (c) 2026 Orbit
   ~
   ~ Licensed under the Apache License, Version 2.0 (the "License");
   ~ you may not use this file except in compliance with the License.
@@ -17,9 +17,9 @@
 <!-- smartling.entity_escaping = false -->
 <!-- smartling.instruction_attributes = instruction -->
 <resources>
-    <string name="desktopAppPromotionToolbarTitle" instruction="Toolbar title of the screen promoting the DuckDuckGo desktop browser">Скачать браузер для компьютера</string>
+    <string name="desktopAppPromotionToolbarTitle" instruction="Toolbar title of the screen promoting the Orbit desktop browser">Скачать браузер для компьютера</string>
     <string name="desktopAppPromotionTitle">Защитите личную информацию на Mac и Windows!</string>
-    <string name="desktopAppPromotionBody">Чтобы скачать DuckDuckGo для Mac или Windows, перейдите на сайт:</string>
+    <string name="desktopAppPromotionBody">Чтобы скачать Orbit для Mac или Windows, перейдите на сайт:</string>
     <string name="desktopAppPromotionUrl" instruction="The download URL shown on screen; not a full link">duckduckgo.com/browser</string>
     <string name="desktopAppPromotionShareDownloadLink">Поделиться ссылкой для скачивания</string>
     <string name="desktopAppPromotionNoThanks">Нет, спасибо</string>

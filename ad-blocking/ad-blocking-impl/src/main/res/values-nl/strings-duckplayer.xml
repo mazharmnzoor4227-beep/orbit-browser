@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  ~ Copyright (c) 2024 DuckDuckGo
+  ~ Copyright (c) 2024 Orbit
   ~
   ~ Licensed under the Apache License, Version 2.0 (the "License");
   ~ you may not use this file except in compliance with the License.
@@ -21,9 +21,9 @@
     <string name="duck_player_cancel">Annuleren</string>
     <string name="duck_player_setting_title">Duck Player</string>
     <string name="duck_player_settings_activity_title">Duck Player</string>
-    <string name="duck_player_settings_activity_description">Met Duck Player kun je YouTube bekijken in DuckDuckGo, zonder gerichte advertenties. Wat je bekijkt heeft geen invloed op je aanbevelingen.\n<annotation type="learn_more_link">Meer informatie</annotation></string>
+    <string name="duck_player_settings_activity_description">Met Duck Player kun je YouTube bekijken in Orbit, zonder gerichte advertenties. Wat je bekijkt heeft geen invloed op je aanbevelingen.\n<annotation type="learn_more_link">Meer informatie</annotation></string>
     <string name="duck_player_settings_video_preferences_header">Videovoorkeuren</string>
-    <string name="duck_player_settings_unavailable_description">Met Duck Player kun je YouTube bekijken in DuckDuckGo, zonder gerichte advertenties. Wat je bekijkt heeft geen invloed op je aanbevelingen.</string>
+    <string name="duck_player_settings_unavailable_description">Met Duck Player kun je YouTube bekijken in Orbit, zonder gerichte advertenties. Wat je bekijkt heeft geen invloed op je aanbevelingen.</string>
     <string name="duck_player_mode_always">Altijd</string>
     <string name="duck_player_mode_never">Nooit</string>
     <string name="duck_player_mode_always_ask">Elke keer vragen</string>
@@ -31,7 +31,7 @@
     <string name="duck_player_close_modal_content_description">Sluiten</string>
     <string name="duck_player_info_modal_title_from_duck_player_page">Te veel advertenties op YouTube? Niet met Duck Player!</string>
     <string name="duck_player_info_modal_title_from_overlay">Te veel advertenties op YouTube? Probeer Duck Player!</string>
-    <string name="duck_player_info_modal_text">Met Duck Player kun je YouTube bekijken in DuckDuckGo, zonder gerichte advertenties. Wat je bekijkt heeft geen invloed op je aanbevelingen.</string>
+    <string name="duck_player_info_modal_text">Met Duck Player kun je YouTube bekijken in Orbit, zonder gerichte advertenties. Wat je bekijkt heeft geen invloed op je aanbevelingen.</string>
     <string name="duck_player_info_modal_button">Ik snap het!</string>
     <string name="duck_player_unavailable">Duck Player is niet beschikbaar</string>
     <string name="duck_player_unavailable_learn_more">Meer informatie</string>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  ~ Copyright (c) 2022 DuckDuckGo
+  ~ Copyright (c) 2022 Orbit
   ~
   ~ Licensed under the Apache License, Version 2.0 (the "License");
   ~ you may not use this file except in compliance with the License.
@@ -17,9 +17,9 @@
 <!-- smartling.entity_escaping = false -->
 <!-- smartling.instruction_attributes = instruction -->
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <string name="appName" translatable="false">DuckDuckGo</string>
-    <string name="appDescription" translatable="false">DuckDuckGo</string>
-    <string name="duckDuckGoLogoDescription">Logo DuckDuckGo</string>
+    <string name="appName" translatable="false">Orbit</string>
+    <string name="appDescription" translatable="false">Orbit</string>
+    <string name="duckDuckGoLogoDescription">Logo Orbit</string>
     <string name="duckDuckGoProtectionPrivacyPeaceTagLine">Soukromí.Ochrana.Pocit jistoty.</string>
     <string name="yes">Ano</string>
     <string name="no">Ne</string>
@@ -30,15 +30,15 @@
     <string name="duckAiChatDeletedSnackbar">Chat smazán</string>
 
     <!-- Onboarding Activity -->
-    <string name="onboardingDefaultBrowserDescription">Přejděte do Nastavení a vždy vyhledávejte a prohlížejte s DuckDuckGo.</string>
-    <string name="onboardingDefaultBrowserTitle">Nastavte si DuckDuckGo jako výchozí</string>
+    <string name="onboardingDefaultBrowserDescription">Přejděte do Nastavení a vždy vyhledávejte a prohlížejte s Orbit.</string>
+    <string name="onboardingDefaultBrowserTitle">Nastavte si Orbit jako výchozí</string>
 
     <!-- Default Browser -->
     <string name="cannotLaunchDefaultAppSettings">Nelze spustit výchozí obrazovku nastavení aplikace.</string>
     <string name="setAsDefaultBrowser">Nastavit jako výchozí prohlížeč</string>
     <string name="defaultBrowserMaybeLater">Možná později</string>
     <string name="defaultBrowserDescriptionNoDefault">Otevírejte odkazy s klidem mysli, pokaždé.</string>
-    <string name="defaultBrowserInstructions">Vyberte DuckDuckGo a klepněte na <font color="#678fff">Vždy</font>.</string>
+    <string name="defaultBrowserInstructions">Vyberte Orbit a klepněte na <font color="#678fff">Vždy</font>.</string>
 
     <!-- Browser Activity -->
     <string name="browserPopupMenu">Menu prohlížeče</string>
@@ -95,11 +95,11 @@
     <!-- Opening external apps -->
     <string name="openExternalApp">Otevřít externí aplikaci</string>
     <string name="launchingExternalApp">Otevřít v jiné aplikaci</string>
-    <string name="confirmOpenExternalApp">Chtěl/a byste opustit DuckDuckGo a zobrazit si tento obsah?</string>
+    <string name="confirmOpenExternalApp">Chtěl/a byste opustit Orbit a zobrazit si tento obsah?</string>
     <string name="unableToOpenLink">Tento typ odkazu nelze otevřít.</string>
 
     <!-- Tabs -->
-    <string name="homeTab" translatable="false">DuckDuckGo</string>
+    <string name="homeTab" translatable="false">Orbit</string>
     <string name="tabActivityTitle">Karty</string>
     <string name="tabsMenuItem">Karty</string>
     <string name="newTabMenuItem">Nová karta</string>
@@ -134,7 +134,7 @@
     <string name="settingsHeadingAppearance">Vzhled</string>
     <string name="settingsWhatsNew">Co je nového</string>
     <string name="settingsHeadingAbout">O nás</string>
-    <string name="settingsAboutDuckduckgo">O DuckDuckGo</string>
+    <string name="settingsAboutDuckduckgo">O Orbit</string>
     <string name="settingsVersion">Verze</string>
     <string name="leaveFeedback">Podělte se o zpětnou vazbu</string>
     <string name="leaveFeedbackNew">Odeslat zpětnou vazbu</string>
@@ -165,12 +165,12 @@
     <string name="settingsAddWidget">Přidat widget na domovskou obrazovku</string>
     <string name="settingsAddressBarPosition">Nastavte pozici adresního řádku</string>
     <string name="settingsEnableVoiceSearch">Povolit soukromé hlasové vyhledávání</string>
-    <string name="settingsDDGOnOtherPlatforms">DuckDuckGo na jiných platformách</string>
+    <string name="settingsDDGOnOtherPlatforms">Orbit na jiných platformách</string>
     <string name="settingsDuckAi">Funkce AI</string>
 
     <!-- Private Search -->
     <string name="privateSearchActivityTitle">Soukromé vyhledávání</string>
-    <string name="privateSearchDescription">DuckDuckGo Private Search je tvůj výchozí vyhledávač, takže můžeš hledat na webu, aniž by tě někdo sledoval.</string>
+    <string name="privateSearchDescription">Orbit Private Search je tvůj výchozí vyhledávač, takže můžeš hledat na webu, aniž by tě někdo sledoval.</string>
     <string name="privateSearchMoreSearchSettingsPrimaryText">Další nastavení vyhledávání</string>
     <string name="privateSearchMoreSearchSettingsSecondaryText">Přizpůsob si jazyk vyhledávání, region a další nastavení</string>
     <string name="privateSearchMoreSearchSettingsTitle">Další nastavení vyhledávání</string>
@@ -188,7 +188,7 @@
     <string name="webTrackingProtectionActivityTitle">Ochrana před sledováním na webu</string>
     <string name="webTrackingProtectionLearnMoreTitle">Ochrana před sledováním na webu</string>
     <string name="webTrackingProtectionTitle">Ochrana před sledováním na webu</string>
-    <string name="webTrackingProtectionExplanationDescription"><![CDATA[Prohlížeč DuckDuckGo poskytuje ochranu proti sledování, která je neustále zapnutá.\n<a href=\"\">Další informace</a>]]></string>
+    <string name="webTrackingProtectionExplanationDescription"><![CDATA[Prohlížeč Orbit poskytuje ochranu proti sledování, která je neustále zapnutá.\n<a href=\"\">Další informace</a>]]></string>
     <string name="webTrackingProtectionExplanationTitle">Jak tě chráníme</string>
     <string name="webTrackingProtectionThirdPartyTrackersTitle">Blokuje trackery třetích stran</string>
     <string name="webTrackingProtectionThirdPartyTrackersDescription">Pomáhá blokovat cookies třetích stran, které se tě snaží sledovat napříč různými weby tím, že brání načítání trackerů třetích stran.</string>
@@ -213,7 +213,7 @@
 
     <!-- Get Desktop Browser -->
     <string name="getDesktopBrowserSettingItemTitle">Nainstalovat prohlížeč pro počítač</string>
-    <string name="getDesktopBrowserSettingItemSubtitleTitle">DuckDuckGo pro Mac a Windows</string>
+    <string name="getDesktopBrowserSettingItemSubtitleTitle">Orbit pro Mac a Windows</string>
     <string name="getDesktopBrowserHideItem">Skrýt</string>
 
     <!-- Cookie Pop-Up Protection -->
@@ -288,10 +288,10 @@
     <string name="settingsClearAiDataTitle">Mazání chatů Duck.ai</string>
     <string name="settingsClearAiDataDeleteMessage">Tlačítko Fire Button taky smaže historii Duck.ai, včetně připnutých chatů.</string>
     <!-- About Activity -->
-    <string name="aboutActivityTitle">O DuckDuckGo</string>
+    <string name="aboutActivityTitle">O Orbit</string>
     <string name="aboutActivityTitleNew">Informace</string>
     <string name="aboutHeaderNewTagLine">Soukromí.Ochrana.Pocit jistoty.</string>
-    <string name="aboutDescriptionBrandUpdate2025">Welcome to the Duck Side!\n\nDuckDuckGo je nezávislá společnost zaměřená na ochranu soukromí na internetu pro každého, kdo chce mít své osobní údaje zase pod kontrolou.\n\nVěříme, že nejlepší způsob, jak ochránit tvoje osobní údaje před hackery, podvodníky a společnostmi, co jim soukromí moc neříká, je vůbec jim přístup k tvým údajům neumožnit. Proto milióny lidí při prohlížení webu <annotation type="chart_comparison">dávají přednost DuckDuckGo před Chromem a dalšími prohlížeči</annotation>. Náš vyhledávač integrovaný v prohlížeči je jako Google, ale nikdy nesleduje, co hledáš. A naše sada funkcí na ochranu soukromí, která zahrnuje blokování reklamních trackerů a cookies, brání firmám ve sběru tvých dat. Náš prohlížeč je navíc zdarma – vyděláváme na <annotation type="privacy_respecting_ads">reklamách ve vyhledávání, které respektují soukromí</annotation> a nezneužívají tvé údaje.\n\nKromě toho nabízíme také <annotation type="ppro_help_page">předplatné DuckDuckGo</annotation>, které je integrované v našem prohlížeči. Předplatitelé získají ještě větší ochranu soukromí díky rychlé a jednoduché <annotation type="vpn_help_page">VPN</annotation>, která pomáhá zabezpečit tvoje online aktivity, přístup k pokročilým modelům umělé inteligence v naší soukromé chatovací službě Duck.ai, službu, která vyhledává a odstraňuje tvoje osobní údaje ze stránek pro vyhledávání lidí, a službě, která obnoví tvoji identitu, pokud by byla odcizena.\n\nPřevezmi kontrolu nad svými osobními údaji a pořiď si prohlížeč navržený tak, aby tvoje data neshromažďoval, ale chránil.</string>
+    <string name="aboutDescriptionBrandUpdate2025">Welcome to the Duck Side!\n\nOrbit je nezávislá společnost zaměřená na ochranu soukromí na internetu pro každého, kdo chce mít své osobní údaje zase pod kontrolou.\n\nVěříme, že nejlepší způsob, jak ochránit tvoje osobní údaje před hackery, podvodníky a společnostmi, co jim soukromí moc neříká, je vůbec jim přístup k tvým údajům neumožnit. Proto milióny lidí při prohlížení webu <annotation type="chart_comparison">dávají přednost Orbit před Chromem a dalšími prohlížeči</annotation>. Náš vyhledávač integrovaný v prohlížeči je jako Google, ale nikdy nesleduje, co hledáš. A naše sada funkcí na ochranu soukromí, která zahrnuje blokování reklamních trackerů a cookies, brání firmám ve sběru tvých dat. Náš prohlížeč je navíc zdarma – vyděláváme na <annotation type="privacy_respecting_ads">reklamách ve vyhledávání, které respektují soukromí</annotation> a nezneužívají tvé údaje.\n\nKromě toho nabízíme také <annotation type="ppro_help_page">předplatné Orbit</annotation>, které je integrované v našem prohlížeči. Předplatitelé získají ještě větší ochranu soukromí díky rychlé a jednoduché <annotation type="vpn_help_page">VPN</annotation>, která pomáhá zabezpečit tvoje online aktivity, přístup k pokročilým modelům umělé inteligence v naší soukromé chatovací službě Duck.ai, službu, která vyhledává a odstraňuje tvoje osobní údaje ze stránek pro vyhledávání lidí, a službě, která obnoví tvoji identitu, pokud by byla odcizena.\n\nPřevezmi kontrolu nad svými osobními údaji a pořiď si prohlížeč navržený tak, aby tvoje data neshromažďoval, ale chránil.</string>
     <string name="no_suggestions">Žádné návrhy</string>
 
     <!-- Broken Site Activity -->
@@ -302,7 +302,7 @@
     <string name="brokenSiteProtectionsOnBannerMessage">Možná zabere vypnutí ochrany.</string>
 
     <!-- Widget -->
-    <string name="searchWidgetTextHint">Hledat DuckDuckGo</string>
+    <string name="searchWidgetTextHint">Hledat Orbit</string>
 
     <!-- Favorites widget -->
     <string name="addFavoriteMenuTitleHighlighted">👋 Přidání oblíbených</string>
@@ -327,7 +327,7 @@
     <string name="surveyCtaLaunchButton">Zúčastnit se průzkumu</string>
     <string name="surveyCtaDismissButton">Ne, děkuji</string>
     <string name="surveyActivityTitle">Průzkum uživatelů</string>
-    <string name="surveyTitle">Průzkum DuckDuckGo</string>
+    <string name="surveyTitle">Průzkum Orbit</string>
     <string name="surveyDismissContentDescription">Odmítnout průzkum</string>
     <string name="surveyLoadingErrorTitle">Ale ne!</string>
     <string name="surveyLoadingErrorText">Náš průzkum se momentálně nenačítá.\nZkuste to prosím později.</string>
@@ -337,14 +337,14 @@
     <string name="addWidgetInstruction1Label">1.</string>
     <string name="addWidgetInstruction1">Dlouze stiskněte domovskou obrazovku a poté otevřete nabídku widgetů.</string>
     <string name="addWidgetInstruction2Label">2.</string>
-    <string name="addWidgetInstruction2">Najděte widget DuckDuckGo.</string>
+    <string name="addWidgetInstruction2">Najděte widget Orbit.</string>
     <string name="addWidgetInstruction3Label">3.</string>
     <string name="addWidgetInstruction3">Přetáhněte widget na domovskou obrazovku.</string>
     <string name="addWidgetInstructionsButtonGoHome">Přejít na domovskou obrazovku</string>
     <string name="addWidgetInstructionsButtonClose">Zavřít</string>
 
     <!-- App Enjoyment / Rating / Feedback -->
-    <string name="appEnjoymentDialogTitle">Líbí se vám DuckDuckGo?</string>
+    <string name="appEnjoymentDialogTitle">Líbí se vám Orbit?</string>
     <string name="appEnjoymentDialogMessage">Rádi bychom věděli, co si myslíte.</string>
     <string name="appEnjoymentDialogPositiveButton">Líbí se mi.</string>
     <string name="appEnjoymentDialogNegativeButton">Je co zlepšovat.</string>
@@ -366,15 +366,15 @@
 
     <!-- Clear Notification -->
     <string name="clearNotificationTitle">Vymazání dat nastaveno na manuální</string>
-    <string name="clearNotificationDescription">Přizpůsobte DuckDuckGo pro automatické vymazání dat prohlížení po každé relaci.</string>
+    <string name="clearNotificationDescription">Přizpůsobte Orbit pro automatické vymazání dat prohlížení po každé relaci.</string>
 
     <!-- Privacy Protection Notification -->
     <string name="privacyProtectionNotificationDefaultTitle">Chráníme vaše soukromí.</string>
     <string name="privacyProtectionNotificationReportTitle">Vaše zpráva o ochraně soukromí</string>
-    <string name="privacyProtectionNotificationDefaultDescription">Použití aplikace DuckDuckGo chrání vaše data blokováním sledovacích zařízení a šifrováním připojení.</string>
-    <string name="privacyProtectionNotificationUpgadeDescription" instruction="Placeholder is a the number of connections we have protected">Chránili jste svá data zabezpečením %1$d nešifrovaných připojení při používání DuckDuckGo.</string>
-    <string name="privacyProtectionNotificationTrackerDescription" instruction="Placeholder is the numer of trackers blocked">Chránili jste svá data blokováním %1$d sledovacích zařízení při používání DuckDuckGo.</string>
-    <string name="privacyProtectionNotificationBothDescription" instruction="%1$d is the number of trackers blocked and %2$d is the number of unencrypted connections">Chránili jste svá data blokováním %1$d sledovacích zařízení a zabezpečením %2$d nešifrovaných připojení při používání DuckDuckGo.</string>
+    <string name="privacyProtectionNotificationDefaultDescription">Použití aplikace Orbit chrání vaše data blokováním sledovacích zařízení a šifrováním připojení.</string>
+    <string name="privacyProtectionNotificationUpgadeDescription" instruction="Placeholder is a the number of connections we have protected">Chránili jste svá data zabezpečením %1$d nešifrovaných připojení při používání Orbit.</string>
+    <string name="privacyProtectionNotificationTrackerDescription" instruction="Placeholder is the numer of trackers blocked">Chránili jste svá data blokováním %1$d sledovacích zařízení při používání Orbit.</string>
+    <string name="privacyProtectionNotificationBothDescription" instruction="%1$d is the number of trackers blocked and %2$d is the number of unencrypted connections">Chránili jste svá data blokováním %1$d sledovacích zařízení a zabezpečením %2$d nešifrovaných připojení při používání Orbit.</string>
     <string name="privacyProtectionNotificationLaunchButton">Znovu začít prohlížení</string>
 
     <!-- Authentication -->
@@ -386,7 +386,7 @@
     <string name="authenticationDialogPasswordHint">Heslo</string>
 
     <!-- User-facing label for when a user selects text and might want to search for that text -->
-    <string name="systemTextSearchMessage">Hledat DuckDuckGo</string>
+    <string name="systemTextSearchMessage">Hledat Orbit</string>
 
     <!-- Webview Recovery -->
     <string name="crashedWebViewErrorMessage">"Tuto webovou stránku nelze zobrazit."</string>
@@ -394,8 +394,8 @@
 
     <!-- System Search-->
     <string name="systemSearchAppNotFound">Aplikace nebyla nalezena</string>
-    <string name="systemSearchOnboardingThanks">Díky, že používáš DuckDuckGo!\nNáš prohlížeč tě chrání před hackery, podvodníky a společnostmi, které nemají osobních dat nikdy dost.</string>
-    <string name="systemSearchOnboardingFeaturesIntroText">Aplikace DuckDuckGo také:</string>
+    <string name="systemSearchOnboardingThanks">Díky, že používáš Orbit!\nNáš prohlížeč tě chrání před hackery, podvodníky a společnostmi, které nemají osobních dat nikdy dost.</string>
+    <string name="systemSearchOnboardingFeaturesIntroText">Aplikace Orbit také:</string>
     <string name="systemSearchOnboardingFeatureOneText">Blokuje nebezpečná sledovací zařízení.</string>
     <string name="systemSearchOnboardingFeatureTwoText">Vynucuje šifrování na webových stránkách.</string>
     <string name="systemSearchOnboardingFeatureThreeText">Vymaže data jedním klepnutím.</string>
@@ -413,7 +413,7 @@
     <string name="daxDialogAppTpRetentionSecondaryButtonText">Teď ne</string>
 
     <!-- New Onboarding Experience -->
-    <string name="onboardingWelcomeTitle">"Vítejte v DuckDuckGo!"</string>
+    <string name="onboardingWelcomeTitle">"Vítejte v Orbit!"</string>
     <string name="onboardingDaxText"><![CDATA[Internet může být někdy trochu strašidelný.<br/><br/>Nebojte se! Anonymní vyhledávání a procházení je jednodušší, než si myslíte.]]></string>
     <string name="onboardingLetsDoItButton">Pojďme na to!</string>
     <string name="daxNonSerpCtaText"><![CDATA[Zatímco Vy budete klepat a přejíždět, já budu blokovat zlovolné sledovače. <br/><br/>Nenechejte se rušit — pokračujte v prohlížení!]]></string>
@@ -503,7 +503,7 @@
     <string name="dosErrorMessage">Spojení přerušeno. Tato webová stránka může poškodit vaše zařízení.</string>
 
     <!-- Precise Location -->
-    <string name="preciseLocationSystemDialogTitle">Povolit polohu zařízení pro prohlížeč DuckDuckGo Privacy?</string>
+    <string name="preciseLocationSystemDialogTitle">Povolit polohu zařízení pro prohlížeč Orbit Privacy?</string>
     <string name="preciseLocationSystemDialogSubtitle" instruction="%1$s and %2$s are both the name of the website requesting the location">%1$s požaduje polohu vašeho zařízení. Nejprve musíte aplikaci povolit, aby odesílala polohu vašeho zařízení, a pak %2$s může požádat o povolení.</string>
     <string name="preciseLocationSystemDialogAllow">Povolit</string>
     <string name="preciseLocationSystemDialogDeny">Možná později</string>
@@ -515,7 +515,7 @@
     <string name="preciseLocationSiteDialogAllowOnce">Pouze pro tuto relaci</string>
     <string name="preciseLocationSiteDialogDenyAlways">Vždy odmítnout</string>
     <string name="preciseLocationSiteDialogDenyOnce">Odmítnout pro tuto relaci</string>
-    <string name="preciseLocationFeatureDescription">Navštívené webové stránky mohou žádat o informace o poloze vašeho zařízení. Dokud výslovně neudělíte oprávnění, nebudou mít k poloze přístup. Platforma DuckDuckGo používá vaši polohu pouze anonymně k zobrazení výsledků místního vyhledávání.</string>
+    <string name="preciseLocationFeatureDescription">Navštívené webové stránky mohou žádat o informace o poloze vašeho zařízení. Dokud výslovně neudělíte oprávnění, nebudou mít k poloze přístup. Platforma Orbit používá vaši polohu pouze anonymně k zobrazení výsledků místního vyhledávání.</string>
     <string name="preciseLocationToggleText">Stránky mohou požádat o mou polohu</string>
     <string name="preciseLocationEmptyListHint">Žádným webovým stránkám nebylo uděleno oprávnění k přístupu k poloze</string>
     <string name="preciseLocationNoSystemPermission">Chcete-li spravovat oprávnění k přístupu k poloze, která jste udělili jednotlivým webovým stránkám, povolte v Nastavení systému Android polohu pro tuto aplikaci.</string>
@@ -531,7 +531,7 @@
 
     <!--  Global Privacy Control-->
     <string name="globalPrivacyControlActivityTitle">Globální kontrola ochrany osobních údajů (GPC)</string>
-    <string name="globalPrivacyControlDescription"><![CDATA[DuckDuckGo automaticky blokuje mnoho trackerů. Pomocí Globální kontroly ochrany osobních údajů (GPC) můžete také požádat zúčastněné webové stránky, aby omezily prodej nebo sdílení vašich osobních údajů s jinými společnostmi. <u><a href=\"\">Více informací</a><u/>]]></string>
+    <string name="globalPrivacyControlDescription"><![CDATA[Orbit automaticky blokuje mnoho trackerů. Pomocí Globální kontroly ochrany osobních údajů (GPC) můžete také požádat zúčastněné webové stránky, aby omezily prodej nebo sdílení vašich osobních údajů s jinými společnostmi. <u><a href=\"\">Více informací</a><u/>]]></string>
     <string name="globalPrivacyControlSetting">Globální kontrola ochrany osobních údajů (GPC)</string>
     <string name="globalPrivacyControlToggle">Globální kontrola ochrany osobních údajů (GPC)</string>
     <string name="disabled">Zakázáno</string>
@@ -567,11 +567,11 @@
     <string name="settingsAccessibility">Usnadnění</string>
     <string name="accessibilityActivityTitle">Usnadnění</string>
     <string name="accessibilityFontSizeTitle">Velikost textu</string>
-    <string name="accessibilityFontSizeHint">Nastav si posuvníkem pohodlnou velikost písma. Webové stránky, které si zobrazíš v DuckDuckGo, se přizpůsobí.</string>
+    <string name="accessibilityFontSizeHint">Nastav si posuvníkem pohodlnou velikost písma. Webové stránky, které si zobrazíš v Orbit, se přizpůsobí.</string>
     <string name="accessibilityForceZoomTitle">Vynutit ruční zvětšení stránky</string>
     <string name="accessibilityForceZoomSubtitle">Nastavit přiblížení rozvíráním a svíráním prstů i na stránkách, které to neumožňují</string>
     <string name="accessibilityTextSizeOverrideTitle">Správa velikosti textu</string>
-    <string name="accessibilityTextSizeOverrideSubtitle">Text na webových stránkách, které si zobrazíš v DuckDuckGo, se přizpůsobí nastavení dole</string>
+    <string name="accessibilityTextSizeOverrideSubtitle">Text na webových stránkách, které si zobrazíš v Orbit, se přizpůsobí nastavení dole</string>
 
     <!-- Privacy Policy -->
     <string name="settingsPrivacyPolicyDuckduckgo">Zásady ochrany osobních údajů</string>
@@ -624,7 +624,7 @@
     <string name="tabSelectedIndicator">Indikátor vybrané karty</string>
     <string name="tabNotSelectedIndicator">Indikátor nevybrané karty</string>
 
-    <string name="shareMultipleLinksTitle" tools:ignore="MissingInstruction">Odkazů z DuckDuckGo: %1$d</string>
+    <string name="shareMultipleLinksTitle" tools:ignore="MissingInstruction">Odkazů z Orbit: %1$d</string>
     <plurals name="shareLinksMenuItem" tools:ignore="ImpliedQuantity,MissingInstruction">
         <item quantity="one">Sdílet odkaz</item>
         <item quantity="few">Sdílet %1$d odkazy</item>
@@ -711,7 +711,7 @@
     </plurals>
 
     <!-- Private voice search -->
-    <string name="accessibilityVoiceSearchSubtitle">Přidej si na adresní řádek funkci soukromého hlasového vyhledávání. Zvuk nikde neukládáme a s nikým ho nesdílíme. Ani DuckDuckGo se k němu nedostane.</string>
+    <string name="accessibilityVoiceSearchSubtitle">Přidej si na adresní řádek funkci soukromého hlasového vyhledávání. Zvuk nikde neukládáme a s nikým ho nesdílíme. Ani Orbit se k němu nedostane.</string>
     <string name="accessibilityVoiceSearchTitle">Soukromé hlasové vyhledávání</string>
 
     <!-- Uploading an image from the camera or choosing to use existing image -->
@@ -719,8 +719,8 @@
     <string name="imageCaptureCameraGalleryDisambiguationTitle">Nahrát obrázek</string>
     <string name="imageCaptureCameraGalleryDisambiguationGalleryOption">Vyber soubor</string>
     <string name="imageCaptureCameraGalleryDisambiguationCameraOption">Vyfotit se</string>
-    <string name="imageCaptureCameraPermissionDeniedTitle">Povolit DuckDuckGo žádat na tomto zařízení o přístup k fotoaparátu</string>
-    <string name="imageCaptureCameraPermissionDeniedMessage">Weby můžou používat fotoaparát, jen když službě DuckDuckGo povolíš žádat o přístup.</string>
+    <string name="imageCaptureCameraPermissionDeniedTitle">Povolit Orbit žádat na tomto zařízení o přístup k fotoaparátu</string>
+    <string name="imageCaptureCameraPermissionDeniedMessage">Weby můžou používat fotoaparát, jen když službě Orbit povolíš žádat o přístup.</string>
     <string name="imageCaptureCameraPermissionDeniedPositiveButton">Otevřít nastavení</string>
     <string name="imageCaptureCameraPermissionDeniedNegativeButton">Zrušit</string>
 
@@ -734,7 +734,7 @@
     <string name="sslErrorHeadline" instruction="Placeholder is domain with certificate issues">Tenhle web nemá platný certifikát. Možná se dokonce připojuješ k serveru, který předstírá, že je %1$s. Tvoje důvěrné informace by mohly být ohrožené.</string>
     <string name="sslErrorLeaveCTA">Opustit tuhle stránku</string>
     <string name="sslErrorAdvancedCTA">Pokročilé</string>
-    <string name="sslErrorExpandedHeadline">DuckDuckGo tě upozorní, když má web neplatný certifikát.</string>
+    <string name="sslErrorExpandedHeadline">Orbit tě upozorní, když má web neplatný certifikát.</string>
     <string name="sslErrorExpandedCTA"><![CDATA[<u>Přijmout riziko a přejít na stránku</u>]]></string>
     <string name="sslErrorExpiredMessage" instruction="Placeholder is domain with certificate issues">Platnost bezpečnostního certifikátu pro %1$s vypršela. Je možné, že web je nesprávně nakonfigurovaný, že útočník prolomil tvoje připojení nebo že tvoje systémové hodiny jsou nesprávné.</string>
     <string name="sslErrorWrongHostMessage" instruction="Placeholder is domain with certificate issues">Bezpečnostní certifikát pro %1$s neodpovídá *.%2$s. Je možné, že web je nesprávně nakonfigurovaný, že útočník prolomil tvoje připojení nebo že tvoje systémové hodiny jsou nesprávné.</string>
@@ -767,7 +767,7 @@
     <string name="highlightsPreOnboardingAddressBarOption2Title">Dole</string>
     <string name="highlightsPreOnboardingAddressBarOption2Description">Vždy po ruce</string>
     <string name="onboardingSearchDaxDialogTitle">Vyzkoušejte vyhledávání!</string>
-    <string name="onboardingSearchDaxDialogDescription">Tvoje vyhledávání v DuckDuckGo je vždycky soukromé.</string>
+    <string name="onboardingSearchDaxDialogDescription">Tvoje vyhledávání v Orbit je vždycky soukromé.</string>
     <string name="onboardingSearchQueryOption1">jak se řekne anglicky kachna</string>
     <string name="onboardingSearchQueryOption1English">jak se řekne španělsky „kachna“</string>
     <string name="onboardingSearchDaxDialogOption2">obsazení avatara</string>
@@ -781,8 +781,8 @@
     <string name="onboardingSitesDaxDialogOption2">yahoo.com</string>
     <string name="onboardingSitesDaxDialogOption3">ebay.com</string>
     <string name="onboardingSitesDaxDialogOption4">Překvap mě!</string>
-    <string name="onboardingSerpDaxDialogDescription"><![CDATA[To je vyhledávač <b>DuckDuckGo Search</b>! Soukromý. Rychlý. S méně reklamami.]]></string>
-    <string name="onboardingSerpDaxDialogBrandDesignTitle">Tohle je vyhledávač DuckDuckGo Search!</string>
+    <string name="onboardingSerpDaxDialogDescription"><![CDATA[To je vyhledávač <b>Orbit Search</b>! Soukromý. Rychlý. S méně reklamami.]]></string>
+    <string name="onboardingSerpDaxDialogBrandDesignTitle">Tohle je vyhledávač Orbit Search!</string>
     <string name="onboardingSerpDaxDialogBrandDesignDescription">Soukromý. Rychlý. S méně reklamami.</string>
     <string name="onboardingSerpDaxDialogButton">Mám to!</string>
     <string name="onboardingSitesSuggestionsDaxDialogTitle">A teď zkus přejít na nějaký web!</string>
@@ -807,7 +807,7 @@
     <string name="onboardingInContextEndDaxDialogDescription">Pamatuj: Když se mnou na webu surfuješ, příšerné reklamy zaženeš. 👌</string>
     <string name="onboardingEndDaxDialogButton">Plácnutí!</string>
     <string name="onboardingPrivacyProDaxDialogTitle">Než to zapomenu...</string>
-    <string name="onboardingPrivacyProDaxDialogDescription"><![CDATA[DuckDuckGo má také <b>volitelné předplatné</b> s bezpečnou <b>VPN</b> a <b>špičkovou soukromou umělou inteligencí</b>.]]></string>
+    <string name="onboardingPrivacyProDaxDialogDescription"><![CDATA[Orbit má také <b>volitelné předplatné</b> s bezpečnou <b>VPN</b> a <b>špičkovou soukromou umělou inteligencí</b>.]]></string>
     <string name="onboardingPrivacyProDaxDialogOkButton">Více informací</string>
     <string name="onboardingPrivacyProDaxDialogFreeTrialOkButton">Vyzkoušej to zdarma!</string>
     <string name="onboardingPrivacyProDaxDialogFreeTrialOkButtonBrandDesign">Vyzkoušej to zdarma!</string>
@@ -822,7 +822,7 @@
 
     <!--Onboarding Reinstall Quick Setup-->
     <string name="preOnboardingReinstallQuickSetupTitle">Vítej zpět!&lt;br/&gt;Chcete si něco přizpůsobit?</string>
-    <string name="preOnboardingReinstallSetDefaultLabel">Nastavit DuckDuckGo jako výchozí</string>
+    <string name="preOnboardingReinstallSetDefaultLabel">Nastavit Orbit jako výchozí</string>
     <string name="preOnboardingReinstallAddHomeScreenWidgetLabel">Přidat widget na domovskou obrazovku</string>
     <string name="preOnboardingReinstallAddressBarLabel">Pozice adresního řádku</string>
     <string name="preOnboardingReinstallAddressBarSearchOptionsLabel">Možnosti vyhledávání v adresním řádku</string>
@@ -854,23 +854,23 @@
     <string name="showOnAppLaunchOptionSpecificPage">Konkrétní stránka</string>
 
     <!-- Privacy Dashboard -->
-    <string name="brokenSiteSubmittedReportMessage">Děkujeme! Podrobnosti od tebe pomůžou zlepšit DuckDuckGo pro všechny!</string>
+    <string name="brokenSiteSubmittedReportMessage">Děkujeme! Podrobnosti od tebe pomůžou zlepšit Orbit pro všechny!</string>
 
     <!--    Default Browser Bottom Sheet Dialog -->
-    <string name="defaultBrowserBottomSheetDialogTitle">Používej DuckDuckGo a získej větší ochranu při prohlížení internetu</string>
-    <string name="defaultBrowserBottomSheetDialogSubTitle">Změň svůj výchozí prohlížeč, aby se odkazy otevíraly v DuckDuckGo.</string>
+    <string name="defaultBrowserBottomSheetDialogTitle">Používej Orbit a získej větší ochranu při prohlížení internetu</string>
+    <string name="defaultBrowserBottomSheetDialogSubTitle">Změň svůj výchozí prohlížeč, aby se odkazy otevíraly v Orbit.</string>
     <string name="defaultBrowserBottomSheetDialogGhostButton" instruction="This text appears on a button">Teď ne</string>
 
     <!-- Default Browser message -->
-    <string name="newTabPageDefaultBrowserMessageHeading">DuckDuckGo není tvůj výchozí prohlížeč. Získej větší ochranu.</string>
+    <string name="newTabPageDefaultBrowserMessageHeading">Orbit není tvůj výchozí prohlížeč. Získej větší ochranu.</string>
     <string name="newTabPageDefaultBrowserMessagePrimaryCta" instruction="This text appears on a button">Nastavit jako výchozí</string>
     <string name="newTabPageDefaultBrowserMessageSecondaryCta" instruction="This text appears on a button">Už se znovu neptat</string>
 
     <!-- Threat protection -->
     <string name="maliciousSiteTitle">Pozor: Tahle stránka může představovat bezpečnostní riziko</string>
-    <string name="maliciousSiteMalwareHeadline"><![CDATA[Služba DuckDuckGo tuhle stránku zablokovala, protože může šířit malware, jehož cílem je narušit zabezpečení zařízení nebo odcizit osobní údaje.\n<a href=\"\">Přečti si víc</a>]]></string>
+    <string name="maliciousSiteMalwareHeadline"><![CDATA[Služba Orbit tuhle stránku zablokovala, protože může šířit malware, jehož cílem je narušit zabezpečení zařízení nebo odcizit osobní údaje.\n<a href=\"\">Přečti si víc</a>]]></string>
     <string name="maliciousSitePhishingHeadline"><![CDATA[Tahle webová stránka se může vydávat za legitimní web, aby tě přiměla k poskytnutí osobních údajů, jako jsou hesla nebo čísla kreditních karet.\n<a href=\"\">Přečti si víc</a>]]></string>
-    <string name="maliciousSiteScamHeadline"><![CDATA[Služba DuckDuckGo zablokovala tuto stránku, protože se tě může pokoušet pod falešnými záminkami přimět k převodu peněz, nákupu padělaného zboží nebo instalaci malwaru.\n<a href=\"\">Přečti si víc</a>]]></string>
+    <string name="maliciousSiteScamHeadline"><![CDATA[Služba Orbit zablokovala tuto stránku, protože se tě může pokoušet pod falešnými záminkami přimět k převodu peněz, nákupu padělaného zboží nebo instalaci malwaru.\n<a href=\"\">Přečti si víc</a>]]></string>
     <string name="maliciousSiteLeaveCTA">Opustit tuhle stránku</string>
     <string name="maliciousSiteAdvancedCTA">Pokročilé</string>
     <string name="maliciousSiteExpandedHeadline"><![CDATA[Pokud věříš, že je tahle stránka bezpečná, můžeš <a href=\"\">nahlásit chybu</a>. Můžeš taky stránku navštívit na vlastní nebezpečí.]]></string>
@@ -882,7 +882,7 @@
     <string name="maliciousSiteSettingLearnMore"><annotation type="learn_more_link">Další informace</annotation></string>
     <string name="maliciousSiteSettingDisabled">Vypnutím téhle funkce můžeš svoje údaje vystavit riziku.</string>
     <string name="threatProtectionTitle">Ochrana proti hrozbám</string>
-    <string name="threatProtectionDescription">Vylepšená ochrana DuckDuckGo zastavuje běžné hrozby a zároveň chrání tvoje připojení.</string>
+    <string name="threatProtectionDescription">Vylepšená ochrana Orbit zastavuje běžné hrozby a zároveň chrání tvoje připojení.</string>
     <string name="smarterEncryptionTitle">Chytřejší šifrování</string>
     <string name="smarterEncryptionDescription"><![CDATA[Automaticky převede odkazy na HTTPS, pokud to jde.<br><a href=\"\">Další informace</a>]]></string>
     <string name="scamBlockerTitle">Blokování podvodů</string>
@@ -914,19 +914,19 @@
 
     <!-- Widgets -->
     <string name="searchOnlyWidgetLabel" instruction="Label for the search-only widget">Jen vyhledávání</string>
-    <string name="searchOnlyWidgetDescription" instruction="Description for the search-only widget">Rychle spusť soukromé vyhledávání pomocí DuckDuckGo.</string>
-    <string name="searchWidgetDescription" instruction="Description for the search widget, which may include Duck.ai and voice search">Vyhledávej soukromě pomocí DuckDuckGo nebo se zeptej Duck.ai. Stačí povolit hlasové vyhledávání a Duck.ai.</string>
+    <string name="searchOnlyWidgetDescription" instruction="Description for the search-only widget">Rychle spusť soukromé vyhledávání pomocí Orbit.</string>
+    <string name="searchWidgetDescription" instruction="Description for the search widget, which may include Duck.ai and voice search">Vyhledávej soukromě pomocí Orbit nebo se zeptej Duck.ai. Stačí povolit hlasové vyhledávání a Duck.ai.</string>
     <string name="searchAndFavoritesWidgetDescription" instruction="Description for the search and favorites widget">Vyhledávej nebo navštěvuj své oblíbené weby soukromě jediným klepnutím. Stačí povolit hlasové vyhledávání a Duck.ai.</string>
     <string name="duckAiOnlyPinShortcutLabel" instruction="Label for the Duck.ai pinned shortcut. Should be Duck.ai in all languages">Duck.ai</string>
 
     <!-- Sync Restore (onboarding) -->
     <string name="syncRestoreDialogTitle">Pojďme pokračovat, kde jsme skončili</string>
-    <string name="syncRestoreDialogDescription">Chceš obnovit záložky, hesla a další data z předchozí synchronizace DuckDuckGo?</string>
+    <string name="syncRestoreDialogDescription">Chceš obnovit záložky, hesla a další data z předchozí synchronizace Orbit?</string>
     <string name="syncRestoreDialogPrimaryCta">Obnovit moje věci</string>
     <string name="syncRestoreDialogSecondaryCta">Přeskočit</string>
 
     <!-- Sync Restore (brand-design onboarding) -->
-    <string name="syncRestoreDialogBrandDesignTitle">Pojďme navázat tam, kde jsi na DuckDuckGo skončil.</string>
+    <string name="syncRestoreDialogBrandDesignTitle">Pojďme navázat tam, kde jsi na Orbit skončil.</string>
     <string name="syncRestoreDialogBrandDesignBody1">Tvé uložené záložky, hesla a další položky jsou připraveny.</string>
 
     <!-- PDF download tooltip -->
@@ -975,7 +975,7 @@
     <!-- Pre-onboarding: input demo screen -->
     <string name="preOnboardingInputModeDemoTitleCustomAi">Teď si vyzkoušej soukromý chat s AI!</string>
     <!-- Pre-onboarding: browser comparison screen -->
-    <string name="preOnboardingDaxDialog2TitleCustomAi">Chceš si z nastavit DuckDuckGo jako výchozí prohlížeč?</string>
+    <string name="preOnboardingDaxDialog2TitleCustomAi">Chceš si z nastavit Orbit jako výchozí prohlížeč?</string>
 
     <!-- Pre-onboarding: widget prompt -->
     <string name="preOnboardingWidgetPromptTitle">Vyzkoušej náš widget na domovskou obrazovku.</string>
@@ -1015,7 +1015,7 @@
     <string name="downloadReasonOptionBlockAds" instruction="Option label on an onboarding screen. The line break is intentional, keep both lines short">Blokovat reklamy\na vyskakovací okna</string>
     <string name="downloadReasonPrimaryCta">Další</string>
 
-    <string name="searchPathComparisonChartTitle" instruction="Title above a chart comparing DuckDuckGo protections with other browsers"><![CDATA[Jsi na správném místě!<br/>Ochrana je aktivní.]]></string>
+    <string name="searchPathComparisonChartTitle" instruction="Title above a chart comparing Orbit protections with other browsers"><![CDATA[Jsi na správném místě!<br/>Ochrana je aktivní.]]></string>
 
     <string name="searchPathInputPreviewTitle" instruction="Shown above the address bar, inviting the user to type a first search">Teď si vyzkoušej soukromé vyhledávání!</string>
 
@@ -1024,19 +1024,19 @@
     <string name="searchPathWithToggleEnabledContextualEndPrimaryCta">Vyzkoušej Duck.ai</string>
     <string name="searchPathWithToggleEnabledContextualEndSecondaryCta">Přeskočit</string>
 
-    <string name="aiPathComparisonChartTitle" instruction="Title above a chart comparing DuckDuckGo protections with other browsers"><![CDATA[Jsi na správném místě!<br/>Ochrana je aktivní.]]></string>
-    <string name="aiPathComparisonChartItem5" instruction="Row in a chart comparing DuckDuckGo with other browsers">Hledej na webu soukromě s blokováním sledovacích prvků</string>
+    <string name="aiPathComparisonChartTitle" instruction="Title above a chart comparing Orbit protections with other browsers"><![CDATA[Jsi na správném místě!<br/>Ochrana je aktivní.]]></string>
+    <string name="aiPathComparisonChartItem5" instruction="Row in a chart comparing Orbit with other browsers">Hledej na webu soukromě s blokováním sledovacích prvků</string>
     <string name="aiPathModelChoiceTitle" instruction="Title above a list of AI models such as ChatGPT and Claude">Vyber si AI, kterou chceš vyzkoušet jako první</string>
     <string name="aiPathModelChoiceBody" instruction="Swap means switching to a different AI model. Duck.ai is the name of the AI chat feature">S Duck.ai můžeš modely kdykoli přepínat.</string>
     <string name="aiPathTogglePositionTitle" instruction="Asks whether new tabs should open in AI chat mode instead of search mode">Chceš, aby se nové karty otevíraly v AI chatu?</string>
     <string name="aiPathTogglePositionPictogramCaption" instruction="Search is the name of the search mode of a toggle in the address bar">Můžeš jedním klepnutím přepnout na Vyhledávání</string>
     <string name="aiPathWithToggleEnabledContextualEndDescription" instruction="Search is the name of the search mode of a toggle in the address bar">Začni soukromý chat s AI Duck.ai, nebo přepni na Vyhledávání a začni s chráněným prohlížením.</string>
 
-    <string name="noAiPathComparisonChartTitle" instruction="Title above a chart comparing DuckDuckGo with other browsers"><![CDATA[Jsi na správném místě!<br/>Funkce AI jsou vypnuté.]]></string>
-    <string name="noAiPathComparisonChartNoSearchAssist" instruction="Row in a chart comparing DuckDuckGo with other browsers">Ve vyhledávání nejsou žádné odpovědi s podporou umělé inteligence</string>
-    <string name="noAiPathComparisonChartNoAiImages" instruction="Row in a chart comparing DuckDuckGo with other browsers">Skrýt obrázky vygenerované AI ve vyhledávání</string>
+    <string name="noAiPathComparisonChartTitle" instruction="Title above a chart comparing Orbit with other browsers"><![CDATA[Jsi na správném místě!<br/>Funkce AI jsou vypnuté.]]></string>
+    <string name="noAiPathComparisonChartNoSearchAssist" instruction="Row in a chart comparing Orbit with other browsers">Ve vyhledávání nejsou žádné odpovědi s podporou umělé inteligence</string>
+    <string name="noAiPathComparisonChartNoAiImages" instruction="Row in a chart comparing Orbit with other browsers">Skrýt obrázky vygenerované AI ve vyhledávání</string>
     <string name="noAiPathPreferenceSelectorTitle">Vyhledávání bez umělé inteligence</string>
-    <string name="noAiPathPreferenceSearchAssistPrimary" instruction="Search Assist is the name of a DuckDuckGo search feature">Search Assist</string>
+    <string name="noAiPathPreferenceSearchAssistPrimary" instruction="Search Assist is the name of a Orbit search feature">Search Assist</string>
     <string name="noAiPathPreferenceSearchAssistSecondary">Zahrnout odpovědi vygenerované umělou inteligencí do výsledků vyhledávání</string>
     <string name="noAiPathPreferenceHideAiGeneratedImagesPrimary">Skrýt obrázky vygenerované umělou inteligencí</string>
     <string name="noAiPathPreferenceHideAiGeneratedImagesSecondary">Filtruj známé weby s AI spamem z výsledků vyhledávání obrázků</string>
@@ -1045,7 +1045,7 @@
 
     <string name="blockAdsPathPreferenceSelectorTitle" instruction="Title of an onboarding screen with ad blocking settings">Internet bez šumu.</string>
 
-    <string name="blockAdsPathComparisonChartTitle" instruction="Title above a chart comparing DuckDuckGo protections with other browsers"><![CDATA[Jsi na správném místě!<br/>Blokování reklam je aktivní.]]></string>
+    <string name="blockAdsPathComparisonChartTitle" instruction="Title above a chart comparing Orbit protections with other browsers"><![CDATA[Jsi na správném místě!<br/>Blokování reklam je aktivní.]]></string>
 
     <string name="input_screen_user_pref_without_ai_updated">Jen vyhledávání</string>
     <string name="input_screen_user_pref_with_ai_updated">Přepínej mezi\nHledáním a Duck.ai</string>
@@ -1073,7 +1073,7 @@
     <string name="downloadsCannotOpenFileErrorMessage">Soubor nejde otevřít. Zkus vyhledat kompatibilní aplikaci.</string>
 
     <!-- Error pages -->
-    <string name="webViewErrorTitle" instruction="Title shown on the error pages">DuckDuckGo nemůže načíst tuto stránku</string>
+    <string name="webViewErrorTitle" instruction="Title shown on the error pages">Orbit nemůže načíst tuto stránku</string>
     <string name="webViewErrorNoConnection" instruction="Message shown when the page fails to load because the device has no internet connection">Zdá se, že internetové připojení je offline.</string>
     <string name="webViewErrorConnectionRefused" instruction="Message shown when the website&apos;s server actively refused the connection">Server odmítl připojení.</string>
     <string name="webViewErrorBadUrl" instruction="Message shown when the hostname of the website could not be resolved">Server se zadaným názvem hostitele nebyl nalezen.</string>

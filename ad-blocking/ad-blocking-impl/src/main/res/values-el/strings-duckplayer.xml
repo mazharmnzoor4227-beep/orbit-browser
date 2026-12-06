@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  ~ Copyright (c) 2024 DuckDuckGo
+  ~ Copyright (c) 2024 Orbit
   ~
   ~ Licensed under the Apache License, Version 2.0 (the "License");
   ~ you may not use this file except in compliance with the License.
@@ -21,9 +21,9 @@
     <string name="duck_player_cancel">Ακύρωση</string>
     <string name="duck_player_setting_title">Duck Player</string>
     <string name="duck_player_settings_activity_title">Duck Player</string>
-    <string name="duck_player_settings_activity_description">Το Duck Player σάς επιτρέπει να παρακολουθείτε YouTube χωρίς στοχευμένες διαφημίσεις στο DuckDuckGo, ενώ το περιεχόμενο που παρακολουθείτε δεν θα επηρεάσει τις συστάσεις που θα λαμβάνετε.<annotation type="learn_more_link">Μάθετε περισσότερα</annotation></string>
+    <string name="duck_player_settings_activity_description">Το Duck Player σάς επιτρέπει να παρακολουθείτε YouTube χωρίς στοχευμένες διαφημίσεις στο Orbit, ενώ το περιεχόμενο που παρακολουθείτε δεν θα επηρεάσει τις συστάσεις που θα λαμβάνετε.<annotation type="learn_more_link">Μάθετε περισσότερα</annotation></string>
     <string name="duck_player_settings_video_preferences_header">Προτιμήσεις βίντεο</string>
-    <string name="duck_player_settings_unavailable_description">Το Duck Player σάς επιτρέπει να παρακολουθείτε YouTube χωρίς στοχευμένες διαφημίσεις στο DuckDuckGo, ενώ το περιεχόμενο που παρακολουθείτε δεν θα επηρεάσει τις συστάσεις που θα λαμβάνετε.</string>
+    <string name="duck_player_settings_unavailable_description">Το Duck Player σάς επιτρέπει να παρακολουθείτε YouTube χωρίς στοχευμένες διαφημίσεις στο Orbit, ενώ το περιεχόμενο που παρακολουθείτε δεν θα επηρεάσει τις συστάσεις που θα λαμβάνετε.</string>
     <string name="duck_player_mode_always">Πάντα</string>
     <string name="duck_player_mode_never">Ποτέ</string>
     <string name="duck_player_mode_always_ask">Να γίνεται ερώτηση κάθε φορά</string>
@@ -31,7 +31,7 @@
     <string name="duck_player_close_modal_content_description">Κλείσιμο</string>
     <string name="duck_player_info_modal_title_from_duck_player_page">Πνίγεστε από τις διαφημίσεις στο YouTube; Όχι με το Duck Player!</string>
     <string name="duck_player_info_modal_title_from_overlay">Πνίγεστε από τις διαφημίσεις στο YouTube; Δοκιμάστε το Duck Player!</string>
-    <string name="duck_player_info_modal_text">Το Duck Player σάς επιτρέπει να παρακολουθείτε YouTube χωρίς στοχευμένες διαφημίσεις στο DuckDuckGo, ενώ το περιεχόμενο που παρακολουθείτε δεν θα επηρεάσει τις συστάσεις που θα λαμβάνετε.</string>
+    <string name="duck_player_info_modal_text">Το Duck Player σάς επιτρέπει να παρακολουθείτε YouTube χωρίς στοχευμένες διαφημίσεις στο Orbit, ενώ το περιεχόμενο που παρακολουθείτε δεν θα επηρεάσει τις συστάσεις που θα λαμβάνετε.</string>
     <string name="duck_player_info_modal_button">Το κατάλαβα!</string>
     <string name="duck_player_unavailable">Το Duck Player δεν είναι διαθέσιμο</string>
     <string name="duck_player_unavailable_learn_more">Μάθετε περισσότερα</string>

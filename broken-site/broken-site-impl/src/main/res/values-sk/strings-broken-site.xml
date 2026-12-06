@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  ~ Copyright (c) 2024 DuckDuckGo
+  ~ Copyright (c) 2024 Orbit
   ~
   ~ Licensed under the Apache License, Version 2.0 (the "License");
   ~ you may not use this file except in compliance with the License.
@@ -18,7 +18,7 @@
 <!-- smartling.instruction_attributes = instruction -->
 <resources>
     <string name="broken_site_prompt_title">Stránka nefunguje? Oznámte nám to.</string>
-    <string name="broken_site_prompt_description">Pomáha nám to vylepšiť prehliadač DuckDuckGo.</string>
+    <string name="broken_site_prompt_description">Pomáha nám to vylepšiť prehliadač Orbit.</string>
     <string name="broken_site_prompt_button_dismiss">Odmietnuť</string>
     <string name="broken_site_prompt_button_report">Nahlásiť nefunkčný web</string>
 </resources>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  ~ Copyright (c) 2026 DuckDuckGo
+  ~ Copyright (c) 2026 Orbit
   ~
   ~ Licensed under the Apache License, Version 2.0 (the "License");
   ~ you may not use this file except in compliance with the License.
@@ -22,7 +22,7 @@
     <!-- Inactivity timeout -->
     <string name="afterInactivityOptionTitle">Toimettomuuden jälkeen</string>
     <string name="afterInactivityTimeoutTitle">Passiivisuusajastin</string>
-    <string name="afterInactivityScreenDescription">Valitse, mitä näet, kun palaat DuckDuckGoon passiivisuuden jälkeen</string>
+    <string name="afterInactivityScreenDescription">Valitse, mitä näet, kun palaat Orbiton passiivisuuden jälkeen</string>
     <string name="afterInactivityOptionMessage" instruction="&apos;%1$s&apos; is a placeholder and will be replaced with the number of minutes, e.g. &apos;after 5 minutes of inactivity&apos;">Valitse, mitä näet, kun palaat palveluun %1$s minuutin jälkeen.</string>
     <string name="afterInactivityTimeoutAlways">Aina</string>
     <string name="afterInactivityTimeout1Minute">1 minuutti</string>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  ~ Copyright (c) 2021 DuckDuckGo
+  ~ Copyright (c) 2021 Orbit
   ~
   ~ Licensed under the Apache License, Version 2.0 (the "License");
   ~ you may not use this file except in compliance with the License.
@@ -36,10 +36,10 @@
     <string name="sync_pdf_description">Obnovovací kód umožňuje synchronizovat hesla, data automatického vyplňování a chaty Duck.ai napříč více zařízeními a obnovit synchronizovaná data, pokud přijdeš o přístup k zařízení.</string>
     <string name="sync_code_box_title">Uchovávej tyhle informace v bezpečí.</string>
     <string name="sync_instructions_title">Jak tento kód funguje?</string>
-    <string name="sync_instructions_step1">Otevři DuckDuckGo na zařízení, které chceš synchronizovat, a v Nastavení přejdi do Sync &amp; Backup.</string>
+    <string name="sync_instructions_step1">Otevři Orbit na zařízení, které chceš synchronizovat, a v Nastavení přejdi do Sync &amp; Backup.</string>
     <string name="sync_instructions_step2">Vyber „Synchronizovat s jiným zařízením“ a naskenuj QR kód nebo zadej textový kód.</string>
     <string name="sync_instructions_step3">Dojde k synchronizaci a ty budeš mít zase přístup ke všem svým datům.</string>
-    <string name="sync_pdf_retention_notice">Pokud nepoužiješ prohlížeč DuckDuckGo se zapnutým Sync &amp; Backup po dobu 18 měsíců, budou tvoje data ze serveru smazána a nepůjde je obnovit.</string>
+    <string name="sync_pdf_retention_notice">Pokud nepoužiješ prohlížeč Orbit se zapnutým Sync &amp; Backup po dobu 18 měsíců, budou tvoje data ze serveru smazána a nepůjde je obnovit.</string>
     <string name="edit_device_dialog_hint">Název zařízení</string>
     <string name="sync_code_copied_message">Kód pro obnovení je zkopírovaný</string>
     <string name="sync_general_error">Něco se pokazilo</string>
@@ -75,10 +75,10 @@
     <string name="syncPromoSecondaryButton">Ne, děkuji</string>
 
     <!-- Sync get apps on other platforms -->
-    <string name="syncGetAppsOnOtherPlatforms">Získat DuckDuckGo na jiných zařízeních</string>
-    <string name="syncGetAppsOnOtherPlatformsTitle">Získej DuckDuckGo na jiných zařízeních, aby se mohla synchronizovat s tímhle</string>
-    <string name="syncGetAppsOnOtherPlatformsActivityTitle">Pořiď si DuckDuckGo</string>
-    <string name="syncGetAppsOnOtherPlatformInstruction" instruction="A URL will be shown after this string">Pokud si chceš stáhnout DuckDuckGo na počítač nebo jiné mobilní zařízení, přejdi sem:</string>
+    <string name="syncGetAppsOnOtherPlatforms">Získat Orbit na jiných zařízeních</string>
+    <string name="syncGetAppsOnOtherPlatformsTitle">Získej Orbit na jiných zařízeních, aby se mohla synchronizovat s tímhle</string>
+    <string name="syncGetAppsOnOtherPlatformsActivityTitle">Pořiď si Orbit</string>
+    <string name="syncGetAppsOnOtherPlatformInstruction" instruction="A URL will be shown after this string">Pokud si chceš stáhnout Orbit na počítač nebo jiné mobilní zařízení, přejdi sem:</string>
     <string name="syncGetAppsOnOtherPlatformInstructionUrl" translatable="false">duckduckgo.com/app</string>
     <string name="syncGetAppsOnOtherPlatformInstructionUrlDownloadButton">Sdílet odkaz ke stažení</string>
     <string name="syncGetAppsOnOtherPlatformInstructionUrlLinkCopied" instruction="This is shown after the user taps on the link, to confirm it was copied to their device clipboard">Odkaz se zkopíroval</string>
@@ -95,28 +95,28 @@
 
     <!-- Get Desktop Browser -->
     <string name="getDesktopBrowserSettingItemTitle">Nainstalovat prohlížeč pro počítač</string>
-    <string name="getDesktopBrowserSettingItemSubtitleTitle">DuckDuckGo pro Mac a Windows</string>
+    <string name="getDesktopBrowserSettingItemSubtitleTitle">Orbit pro Mac a Windows</string>
 
     <!-- Chat sync promo -->
     <string name="sync_chat_promo_banner_title">Získej přístup ke svým chatům napříč všemi zařízeními pomocí funkce Sync &amp; Backup.</string>
     <string name="sync_chat_promo_banner_cta_title">Synchronizovat s jiným zařízením</string>
     <string name="sync_chat_bottom_sheet_title">Pojďme synchronizovat tvé chaty napříč tvými zařízeními!</string>
-    <string name="sync_chat_bottom_sheet_description">QR kód najdeš v aplikaci DuckDuckGo na druhém zařízení v nabídce Nastavení › Sync &amp; Backup › Synchronizace s jiným zařízením.</string>
+    <string name="sync_chat_bottom_sheet_description">QR kód najdeš v aplikaci Orbit na druhém zařízení v nabídce Nastavení › Sync &amp; Backup › Synchronizace s jiným zařízením.</string>
     <string name="sync_chat_bottom_sheet_positive">Naskenuj QR kód</string>
     <string name="sync_chat_bottom_sheet_negative">Teď ne</string>
 
     <!-- v2 consent-dialog data-access copy (kind-specific; shared by joiner & host) -->
-    <string name="sync_v2_confirmation_message_ddg" instruction="Placeholder is a peer device name, e.g. Samsung S23.">\"%1$s\" bude mít přístup k tvým synchronizovaným heslům z DuckDuckGo, údajům pro automatické vyplňování a chatům v Duck.ai.</string>
+    <string name="sync_v2_confirmation_message_ddg" instruction="Placeholder is a peer device name, e.g. Samsung S23.">\"%1$s\" bude mít přístup k tvým synchronizovaným heslům z Orbit, údajům pro automatické vyplňování a chatům v Duck.ai.</string>
     <string name="sync_v2_confirmation_message_3p" instruction="Placeholder is a peer device name, e.g. Samsung S23.">„%1$s“ bude mít přístup k tvým synchronizovaným chatům Duck.ai.</string>
-    <string name="sync_v2_confirmation_message_unknown_peer_ddg">Druhé zařízení bude mít přístup k tvým synchronizovaným heslům z DuckDuckGo, údajům pro automatické vyplňování a chatům v Duck.ai.</string>
+    <string name="sync_v2_confirmation_message_unknown_peer_ddg">Druhé zařízení bude mít přístup k tvým synchronizovaným heslům z Orbit, údajům pro automatické vyplňování a chatům v Duck.ai.</string>
     <string name="sync_v2_confirmation_message_unknown_peer_3p">Druhé zařízení bude mít přístup k tvým synchronizovaným chatům s Duck.ai.</string>
 
     <!-- v2 pairing terminal-outcome copy (interim, English-only). Spec 2026-06-17 (title-primary). -->
     <string name="sync_v2_error_pairing_failed">Synchronizace se nezdařila.</string>
     <string name="sync_v2_error_pairing_rejected">Synchronizace byla zrušena na tvém druhém zařízení.</string>
     <string name="sync_v2_error_pairing_canceled">Synchronizace byla zrušena.</string>
-    <string name="sync_v2_error_upgrade_required">Aktualizuj prohlížeč DuckDuckGo a zkus to znovu.</string>
-    <string name="sync_v2_error_third_party_already_upgraded">Synchronizuj toto zařízení z již připojeného prohlížeče DuckDuckGo na jiném zařízení</string>
+    <string name="sync_v2_error_upgrade_required">Aktualizuj prohlížeč Orbit a zkus to znovu.</string>
+    <string name="sync_v2_error_third_party_already_upgraded">Synchronizuj toto zařízení z již připojeného prohlížeče Orbit na jiném zařízení</string>
     <string name="sync_v2_error_try_again">Zkus to znovu.</string>
     <string name="sync_v2_error_got_it">Rozumím</string>
     <string name="sync_v2_already_paired_title">Už se synchronizuje.</string>
@@ -125,10 +125,10 @@
     <!-- Simplified Sync -->
 
     <!-- Sync settings screen: header -->
-    <string name="sync_simplified_settings_header_headline_disabled">Udržuj si DuckDuckGo synchronizovaný!</string>
-    <string name="sync_simplified_settings_header_headline_enabled">DuckDuckGo je synchronizován.</string>
-    <string name="sync_simplified_settings_header_body_disabled">Synchronizuj a zálohuj si data pro automatické vyplnění a záložky ve všech svých aplikacích DuckDuckGo se šifrováním end-to-end.</string>
-    <string name="sync_simplified_settings_header_body_disabled_with_duck_ai">Synchronizuj a zálohuj si data pro automatické vyplnění, záložky a chaty Duck.ai, vše šifrované end-to-end napříč tvými aplikacemi DuckDuckGo.</string>
+    <string name="sync_simplified_settings_header_headline_disabled">Udržuj si Orbit synchronizovaný!</string>
+    <string name="sync_simplified_settings_header_headline_enabled">Orbit je synchronizován.</string>
+    <string name="sync_simplified_settings_header_body_disabled">Synchronizuj a zálohuj si data pro automatické vyplnění a záložky ve všech svých aplikacích Orbit se šifrováním end-to-end.</string>
+    <string name="sync_simplified_settings_header_body_disabled_with_duck_ai">Synchronizuj a zálohuj si data pro automatické vyplnění, záložky a chaty Duck.ai, vše šifrované end-to-end napříč tvými aplikacemi Orbit.</string>
     <string name="sync_simplified_settings_header_body_enabled">Tvoje záložky a data pro automatické vyplňování se synchronizují a zálohují se šifrováním end-to-end.</string>
     <string name="sync_simplified_settings_header_body_enabled_with_duck_ai">Tvoje záložky, data pro automatické vyplňování a chaty Duck.ai se synchronizují a zálohují se šifrováním end-to-end.</string>
 
@@ -146,7 +146,7 @@
     <string name="sync_simplified_settings_bookmarks_section_header">Záložky</string>
     <string name="sync_simplified_settings_recovery_section_header">Obnova</string>
     <string name="sync_simplified_settings_restore_on_reinstall_item">Obnovit při přeinstalaci aplikace</string>
-    <string name="sync_simplified_settings_restore_on_reinstall_item_hint">Pokud přeinstaluješ aplikaci DuckDuckGo, zeptáme se tě, jestli chceš obnovit data na tomto zařízení.</string>
+    <string name="sync_simplified_settings_restore_on_reinstall_item_hint">Pokud přeinstaluješ aplikaci Orbit, zeptáme se tě, jestli chceš obnovit data na tomto zařízení.</string>
     <string name="sync_simplified_settings_copy_recovery_code_item">Zkopíruj si kód pro obnovení</string>
     <string name="sync_simplified_settings_download_recovery_code_item">Stáhni si kód pro obnovení</string>
     <string name="sync_simplified_settings_download_recovery_code_item_hint">Tenhle kód můžeš použít k obnovení svých dat, pokud k tomuhle zařízení ztratíš přístup. Bezpečně si ho ulož.</string>
@@ -158,7 +158,7 @@
     <!-- Sync settings screen: both states -->
     <string name="sync_simplified_settings_notify_me_title">Oznámení jsou vypnutá</string>
     <string name="sync_simplified_settings_notify_me_body">Nech si poslat upozornění v případě, že dojde k chybě Sync &amp; Backup.</string>
-    <string name="sync_simplified_settings_get_other_devices_item">Nainstaluj si DuckDuckGo na další zařízení</string>
+    <string name="sync_simplified_settings_get_other_devices_item">Nainstaluj si Orbit na další zařízení</string>
     <string name="sync_simplified_settings_get_desktop_browser_item">Nainstaluj si prohlížeč pro počítač</string>
 
     <!-- Sync settings screen: delete server data dialog -->
@@ -213,18 +213,18 @@
 
     <!-- Scanner screen: camera tab -->
     <string name="sync_simplified_scanner_camera_header_headline">Naskenuj QR kód.</string>
-    <string name="sync_simplified_scanner_camera_header_body">Otevři <annotation type="icon">￼</annotation> <b><annotation type="highlight">DuckDuckGo pro počítač</annotation></b>\n<annotation type="gap">\n</annotation>a přejdi do <annotation type="highlight">Sync &amp; Backup</annotation> › <annotation type="highlight">Synchronizace s jiným zařízením</annotation></string>
-    <string name="sync_simplified_scanner_camera_header_body_pairing_url_v2" instruction="Placeholder is a short web address like duck.com/pair">Otevři <annotation type="icon">￼</annotation> <b><annotation type="highlight">DuckDuckGo pro počítač</annotation></b>\n<annotation type="gap">\n</annotation>přejdi na <b><annotation type="url">%1$s</annotation></b> a zobrazí se ti QR kód.</string>
+    <string name="sync_simplified_scanner_camera_header_body">Otevři <annotation type="icon">￼</annotation> <b><annotation type="highlight">Orbit pro počítač</annotation></b>\n<annotation type="gap">\n</annotation>a přejdi do <annotation type="highlight">Sync &amp; Backup</annotation> › <annotation type="highlight">Synchronizace s jiným zařízením</annotation></string>
+    <string name="sync_simplified_scanner_camera_header_body_pairing_url_v2" instruction="Placeholder is a short web address like duck.com/pair">Otevři <annotation type="icon">￼</annotation> <b><annotation type="highlight">Orbit pro počítač</annotation></b>\n<annotation type="gap">\n</annotation>přejdi na <b><annotation type="url">%1$s</annotation></b> a zobrazí se ti QR kód.</string>
     <string name="sync_simplified_scanner_camera_primary_button_v2">Rozumím</string>
-    <string name="sync_simplified_scanner_no_permission_headline_v2">DuckDuckGo potřebuje přístup k fotoaparátu.</string>
+    <string name="sync_simplified_scanner_no_permission_headline_v2">Orbit potřebuje přístup k fotoaparátu.</string>
     <string name="sync_simplified_scanner_no_permission_body_v2">K naskenování QR kódu je potřeba přístup k fotoaparátu.</string>
     <string name="sync_simplified_scanner_no_permission_primary_button_v2">Změnit oprávnění</string>
     <string name="sync_simplified_scanner_no_hardware_headline">Fotoaparát není dostupný</string>
 
     <!-- Scanner screen: manual entry tab -->
     <string name="sync_simplified_scanner_manual_entry_header_headline">Zadej kód Sync</string>
-    <string name="sync_simplified_scanner_manual_entry_header_body">Otevři druhou <annotation type="icon">￼</annotation> <b><annotation type="highlight">aplikaci DuckDuckGo</annotation></b>\n<annotation type="gap">\n</annotation>Přejdi do <annotation type="highlight">Sync &amp; Backup</annotation> › <annotation type="highlight">Synchronizace s jiným zařízením</annotation> › <annotation type="highlight">Zkopírovat textový kód</annotation></string>
-    <string name="sync_simplified_scanner_manual_entry_header_body_pairing_url" instruction="Placeholder is a short web address like duck.com/pair">Otevři další <annotation type="icon">￼</annotation> <b><annotation type="highlight">aplikaci DuckDuckGo</annotation></b>\n<annotation type="gap">\n</annotation>přejdi na <b><annotation type="url">%1$s</annotation></b> a zkopíruj textový kód.</string>
+    <string name="sync_simplified_scanner_manual_entry_header_body">Otevři druhou <annotation type="icon">￼</annotation> <b><annotation type="highlight">aplikaci Orbit</annotation></b>\n<annotation type="gap">\n</annotation>Přejdi do <annotation type="highlight">Sync &amp; Backup</annotation> › <annotation type="highlight">Synchronizace s jiným zařízením</annotation> › <annotation type="highlight">Zkopírovat textový kód</annotation></string>
+    <string name="sync_simplified_scanner_manual_entry_header_body_pairing_url" instruction="Placeholder is a short web address like duck.com/pair">Otevři další <annotation type="icon">￼</annotation> <b><annotation type="highlight">aplikaci Orbit</annotation></b>\n<annotation type="gap">\n</annotation>přejdi na <b><annotation type="url">%1$s</annotation></b> a zkopíruj textový kód.</string>
     <string name="sync_simplified_scanner_manual_entry_example_code_label">Příklad kódu:</string>
     <string name="sync_simplified_scanner_manual_entry_primary_button">Vložit kód Sync</string>
     <string name="sync_simplified_scanner_manual_entry_invalid_code_message">Vložený kód je bohužel neplatný.</string>
@@ -232,8 +232,8 @@
     <!-- QR Code screen -->
     <string name="sync_simplified_qr_code_screen_title">QR kód</string>
     <string name="sync_simplified_qr_code_header_headline">Naskenuj z jiného zařízení</string>
-    <string name="sync_simplified_qr_code_header_body">Na jiném zařízení otevři <annotation type="icon">￼</annotation> <b><annotation type="highlight">DuckDuckGo</annotation></b>\n<annotation type="gap">\n</annotation>a přejdi do <annotation type="highlight">Sync &amp; Backup</annotation> › <annotation type="highlight">Synchronizace s jiným zařízením</annotation> a naskenuj tenhle kód:</string>
-    <string name="sync_simplified_qr_code_header_body_pairing_url" instruction="Placeholder is a short web address like duck.com/pair">Otevři další <annotation type="icon">￼</annotation> <b><annotation type="highlight">DuckDuckGo</annotation></b>\n<annotation type="gap">\n</annotation>přejdi na <b><annotation type="url">%1$s</annotation></b> a naskenuj tenhle kód:</string>
+    <string name="sync_simplified_qr_code_header_body">Na jiném zařízení otevři <annotation type="icon">￼</annotation> <b><annotation type="highlight">Orbit</annotation></b>\n<annotation type="gap">\n</annotation>a přejdi do <annotation type="highlight">Sync &amp; Backup</annotation> › <annotation type="highlight">Synchronizace s jiným zařízením</annotation> a naskenuj tenhle kód:</string>
+    <string name="sync_simplified_qr_code_header_body_pairing_url" instruction="Placeholder is a short web address like duck.com/pair">Otevři další <annotation type="icon">￼</annotation> <b><annotation type="highlight">Orbit</annotation></b>\n<annotation type="gap">\n</annotation>přejdi na <b><annotation type="url">%1$s</annotation></b> a naskenuj tenhle kód:</string>
     <string name="sync_simplified_qr_code_copy_button">Zkopírovat textový kód</string>
     <string name="sync_simplified_qr_code_share_button">Sdílet</string>
     <string name="sync_simplified_qr_code_copied_message">Kód pro obnovení byl zkopírován</string>
@@ -263,7 +263,7 @@
     <string name="sync_simplified_recovery_code_label">Kód pro obnovení</string>
     <string name="sync_simplified_recovery_code_download_button">Stáhni si kód pro obnovení</string>
     <string name="sync_simplified_recovery_code_restore_on_reinstall_item">Obnovit při přeinstalaci aplikace</string>
-    <string name="sync_simplified_recovery_code_restore_on_reinstall_item_hint">Pokud přeinstaluješ aplikaci DuckDuckGo, zeptáme se tě, jestli chceš obnovit data na tomto zařízení.</string>
+    <string name="sync_simplified_recovery_code_restore_on_reinstall_item_hint">Pokud přeinstaluješ aplikaci Orbit, zeptáme se tě, jestli chceš obnovit data na tomto zařízení.</string>
     <string name="sync_simplified_recovery_code_primary_button">Hotovo</string>
     <string name="sync_simplified_recovery_code_copied_message">Kód pro obnovení byl zkopírován</string>
     <string name="sync_simplified_recovery_code_storage_permission_message">Povol ukládání, aby se mohlo uložit PDF pro obnovení</string>
@@ -299,7 +299,7 @@
 
     <!-- Deep link setup: confirmation dialog and device-auth prompt, shown on the settings screen when an inbound sync pairing link is opened -->
     <string name="sync_simplified_deep_link_confirmation_dialog_title">Synchronizovat nové zařízení?</string>
-    <string name="sync_simplified_deep_link_confirmation_dialog_body" instruction="Placeholder is a device name. e.g., Samsung S23">„%1$s“ bude moct přistupovat k tvým synchronizovaným datům DuckDuckGo.</string>
+    <string name="sync_simplified_deep_link_confirmation_dialog_body" instruction="Placeholder is a device name. e.g., Samsung S23">„%1$s“ bude moct přistupovat k tvým synchronizovaným datům Orbit.</string>
     <string name="sync_simplified_deep_link_confirmation_dialog_primary_button">Synchronizovat teď</string>
     <string name="sync_simplified_deep_link_confirmation_dialog_secondary_button">Zrušit</string>
     <string name="sync_simplified_deep_link_auth_prompt_title">Nastavit Sync &amp; Backup</string>
@@ -328,8 +328,8 @@
     <!-- Multi-device Sync promo on bookmarks screen -->
     <string name="sync_bookmarks_multi_device_promo_title">Synchronizovat záložky i s aplikací pro počítač?</string>
     <string name="sync_bookmarks_multi_device_promo_message">Funkce Sync &amp; Backup je na tomto zařízení zapnutá.</string>
-    <string name="sync_bookmarks_multi_device_promo_primary_button" instruction="Button that starts connecting this device to the DuckDuckGo desktop app with Sync &amp; Backup">Připojit</string>
-    <string name="sync_bookmarks_multi_device_promo_secondary_button" instruction="Button that opens a page about getting the DuckDuckGo desktop app">Stáhnout aplikaci</string>
+    <string name="sync_bookmarks_multi_device_promo_primary_button" instruction="Button that starts connecting this device to the Orbit desktop app with Sync &amp; Backup">Připojit</string>
+    <string name="sync_bookmarks_multi_device_promo_secondary_button" instruction="Button that opens a page about getting the Orbit desktop app">Stáhnout aplikaci</string>
 
     <!-- Sync promo in bookmark added dialog -->
     <string name="sync_bookmark_added_set_up_promo_title">Synchronizuj a zálohuj si záložky</string>
@@ -356,8 +356,8 @@
     <!-- Multi-device Sync promo on passwords screen -->
     <string name="sync_passwords_multi_device_promo_title">Synchronizovat hesla i s aplikací pro počítač?</string>
     <string name="sync_passwords_multi_device_promo_message">Funkce Sync &amp; Backup je na tomto zařízení zapnutá.</string>
-    <string name="sync_passwords_multi_device_promo_primary_button" instruction="Button that starts connecting this device to the DuckDuckGo desktop app with Sync &amp; Backup">Připojit</string>
-    <string name="sync_passwords_multi_device_promo_secondary_button" instruction="Button that opens a page about getting the DuckDuckGo desktop app">Stáhnout aplikaci</string>
+    <string name="sync_passwords_multi_device_promo_primary_button" instruction="Button that starts connecting this device to the Orbit desktop app with Sync &amp; Backup">Připojit</string>
+    <string name="sync_passwords_multi_device_promo_secondary_button" instruction="Button that opens a page about getting the Orbit desktop app">Stáhnout aplikaci</string>
 
     <!-- Device Activity and new synced device alerts -->
     <string name="syncAuditLogTitle" instruction="Title of a screen, and of a section in Sync settings, that lists the devices that synced with or were removed from this Sync account">Aktivita zařízení</string>
@@ -425,7 +425,7 @@
     <string name="syncNewLoginNotificationsTitle" instruction="Label of a switch in Sync settings. When it is on, the app shows a notification when a new device syncs with this account">Upozorňovat na nová připojení</string>
     <string name="syncNewLoginNotificationsDescription">Dostávej oznámení vždy, když se do Sync &amp; Backup přidá nové zařízení.</string>
     <string name="syncNewLoginNotificationsEnable">Povolit oznámení</string>
-    <string name="syncNewLoginNotificationsSettingsDialogTitle">Vyžaduje oprávnění k zasílání oznámení pro DuckDuckGo</string>
-    <string name="syncNewLoginNotificationsSettingsDialogMessage">Pokud chceš zapnout oznámení o nových zařízeních, povol oznámení pro DuckDuckGo v systémovém Nastavení.</string>
+    <string name="syncNewLoginNotificationsSettingsDialogTitle">Vyžaduje oprávnění k zasílání oznámení pro Orbit</string>
+    <string name="syncNewLoginNotificationsSettingsDialogMessage">Pokud chceš zapnout oznámení o nových zařízeních, povol oznámení pro Orbit v systémovém Nastavení.</string>
     <string name="syncNewLoginNotificationsSettingsDialogConfirm">Přejdi do Nastavení…</string>
 </resources>

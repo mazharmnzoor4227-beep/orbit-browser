@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  ~ Copyright (c) 2023 DuckDuckGo
+  ~ Copyright (c) 2023 Orbit
   ~
   ~ Licensed under the Apache License, Version 2.0 (the "License");
   ~ you may not use this file except in compliance with the License.
@@ -17,9 +17,9 @@
 <!-- smartling.entity_escaping = false -->
 <!-- smartling.instruction_attributes = instruction -->
 <resources>
-    <string name="windows_app">Aplikacija DuckDuckGo za sistem Windows</string>
-    <string name="windows_title">Pridobite DuckDuckGo za Windows!</string>
-    <string name="windows_description">DuckDuckGo za sistem Windows ima vse, kar potrebujete za zasebnejše brskanje – zasebno iskanje, blokiranje sledenja, prisilno šifriranje in blokiranje pojavnih oken s piškotki ter še več najboljših zaščit v svojem razredu.\n\nV računalniku s sistemom Windows pojdite na:</string>
+    <string name="windows_app">Aplikacija Orbit za sistem Windows</string>
+    <string name="windows_title">Pridobite Orbit za Windows!</string>
+    <string name="windows_description">Orbit za sistem Windows ima vse, kar potrebujete za zasebnejše brskanje – zasebno iskanje, blokiranje sledenja, prisilno šifriranje in blokiranje pojavnih oken s piškotki ter še več najboljših zaščit v svojem razredu.\n\nV računalniku s sistemom Windows pojdite na:</string>
     <string name="windows_description_link">duckduckgo.com/windows</string>
     <string name="windows_share_title">Daj povezavo v skupno rabo</string>
     <string name="windows_share_text">Ste pripravljeni začeti brskati zasebno v sistemu Windows?\n\nZa prenos obiščite ta URL v računalniku z operacijskim sistemom Windows:\nhttps://duckduckgo.com/windows?origin=funnel_browser_android_settings</string>

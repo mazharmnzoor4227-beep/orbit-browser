@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-  ~ Copyright (c) 2022 DuckDuckGo
+  ~ Copyright (c) 2022 Orbit
   ~
   ~ Licensed under the Apache License, Version 2.0 (the "License");
   ~ you may not use this file except in compliance with the License.
@@ -17,11 +17,11 @@
 <!-- smartling.entity_escaping = false -->
 <!-- smartling.instruction_attributes = instruction -->
 <resources>
-    <string name="macos_app">DuckDuckGo App for Mac</string>
-    <string name="macos_title">Get DuckDuckGo for Mac!</string>
+    <string name="macos_app">Orbit App for Mac</string>
+    <string name="macos_title">Get Orbit for Mac!</string>
 
     <string name="macos_share_title">Share Link</string>
-    <string name="macos_description_text">DuckDuckGo for Mac has the speed you need, the browser features you expect, and comes packed with our best-in-class privacy essentials.\n\nOn your Mac, go to:</string>
+    <string name="macos_description_text">Orbit for Mac has the speed you need, the browser features you expect, and comes packed with our best-in-class privacy essentials.\n\nOn your Mac, go to:</string>
     <string name="macos_description_link">duckduckgo.com/mac</string>
     <string name="macos_share_text">Ready to start browsing privately on Mac?\n\nVisit this URL on your Mac to download:\nhttps://duckduckgo.com/mac?origin=funnel_browser_android_settings</string>
 

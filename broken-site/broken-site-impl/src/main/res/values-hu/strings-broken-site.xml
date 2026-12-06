@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  ~ Copyright (c) 2024 DuckDuckGo
+  ~ Copyright (c) 2024 Orbit
   ~
   ~ Licensed under the Apache License, Version 2.0 (the "License");
   ~ you may not use this file except in compliance with the License.
@@ -18,7 +18,7 @@
 <!-- smartling.instruction_attributes = instruction -->
 <resources>
     <string name="broken_site_prompt_title">Nem működik a webhely? Jelezd nekünk.</string>
-    <string name="broken_site_prompt_description">Ez segít minket a DuckDuckGo böngésző tökéletesítésében.</string>
+    <string name="broken_site_prompt_description">Ez segít minket a Orbit böngésző tökéletesítésében.</string>
     <string name="broken_site_prompt_button_dismiss">Elutasítás</string>
     <string name="broken_site_prompt_button_report">Hibás weboldal jelentése</string>
 </resources>

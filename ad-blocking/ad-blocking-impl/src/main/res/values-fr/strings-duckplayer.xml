@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  ~ Copyright (c) 2024 DuckDuckGo
+  ~ Copyright (c) 2024 Orbit
   ~
   ~ Licensed under the Apache License, Version 2.0 (the "License");
   ~ you may not use this file except in compliance with the License.
@@ -21,9 +21,9 @@
     <string name="duck_player_cancel">Annuler</string>
     <string name="duck_player_setting_title">Duck Player</string>
     <string name="duck_player_settings_activity_title">Duck Player</string>
-    <string name="duck_player_settings_activity_description">Duck Player vous permet de regarder YouTube sans publicités ciblées dans DuckDuckGo. De plus, ce que vous regardez n\'influence pas vos recommandations.\n<annotation type="learn_more_link">En savoir plus</annotation></string>
+    <string name="duck_player_settings_activity_description">Duck Player vous permet de regarder YouTube sans publicités ciblées dans Orbit. De plus, ce que vous regardez n\'influence pas vos recommandations.\n<annotation type="learn_more_link">En savoir plus</annotation></string>
     <string name="duck_player_settings_video_preferences_header">Préférences vidéo</string>
-    <string name="duck_player_settings_unavailable_description">Duck Player vous permet de regarder YouTube sans publicités ciblées dans DuckDuckGo. De plus, ce que vous regardez n\'influence pas vos recommandations.</string>
+    <string name="duck_player_settings_unavailable_description">Duck Player vous permet de regarder YouTube sans publicités ciblées dans Orbit. De plus, ce que vous regardez n\'influence pas vos recommandations.</string>
     <string name="duck_player_mode_always">Toujours</string>
     <string name="duck_player_mode_never">Jamais</string>
     <string name="duck_player_mode_always_ask">Toujours demander</string>
@@ -31,7 +31,7 @@
     <string name="duck_player_close_modal_content_description">Fermer</string>
     <string name="duck_player_info_modal_title_from_duck_player_page">YouTube vous inonde de publicités ? Pas avec Duck Player !</string>
     <string name="duck_player_info_modal_title_from_overlay">YouTube vous inonde de publicités ? Essayez Duck Player !</string>
-    <string name="duck_player_info_modal_text">Duck Player vous permet de regarder YouTube sans publicités ciblées dans DuckDuckGo. De plus, ce que vous regardez n\'influence pas vos recommandations.</string>
+    <string name="duck_player_info_modal_text">Duck Player vous permet de regarder YouTube sans publicités ciblées dans Orbit. De plus, ce que vous regardez n\'influence pas vos recommandations.</string>
     <string name="duck_player_info_modal_button">J\'ai compris !</string>
     <string name="duck_player_unavailable">Duck Player n\'est pas disponible</string>
     <string name="duck_player_unavailable_learn_more">En savoir plus</string>

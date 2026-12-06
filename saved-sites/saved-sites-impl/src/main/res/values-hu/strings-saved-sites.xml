@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  ~ Copyright (c) 2023 DuckDuckGo
+  ~ Copyright (c) 2023 Orbit
   ~
   ~ Licensed under the Apache License, Version 2.0 (the "License");
   ~ you may not use this file except in compliance with the License.
@@ -87,7 +87,7 @@
     <string name="deleteBookmark" instruction="%1$s is the bookmark name">"Törlöd a(z) %1$s könyvjelzőt?"</string>
     <string name="addToFavorites">Hozzáadás a kedvencekhez</string>
     <string name="editBookmark">Könyvjelző szerkesztése</string>
-    <string name="importBookmarksDescription">Ha a könyvjelzőid egy másik böngészőben vannak mentve,\nimportálhatod azokat a DuckDuckGo alkalmazásba.</string>
+    <string name="importBookmarksDescription">Ha a könyvjelzőid egy másik böngészőben vannak mentve,\nimportálhatod azokat a Orbit alkalmazásba.</string>
     <string name="importBookmarks">Könyvjelzők importálása</string>
     <string name="noResultsFor" instruction="%1$s is the search term">Nincs találat erre: „%1$s”</string>
     <string name="removeFromFavorites">Eltávolítás a kedvencek közül</string>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  ~ Copyright (c) 2025 DuckDuckGo
+  ~ Copyright (c) 2025 Orbit
   ~
   ~ Licensed under the Apache License, Version 2.0 (the "License");
   ~ you may not use this file except in compliance with the License.
@@ -41,8 +41,8 @@
     <string name="browserMenuAutofill">Wachtwoorden</string>
     <string name="browserMenuDownloads">Downloads</string>
     <string name="browserMenuSettings">Instellingen</string>
-    <string name="browserMenuOpenInDDG">Openen in DuckDuckGo</string>
-    <string name="browserMenuRunningInDDG">Uitgevoerd in DuckDuckGo</string>
+    <string name="browserMenuOpenInDDG">Openen in Orbit</string>
+    <string name="browserMenuRunningInDDG">Uitgevoerd in Orbit</string>
     <string name="browserMenuSetAsDefaultBrowser">Instellen als standaard browser</string>
     <string name="browserMenuNewChat">Nieuwe chat</string>
     <string name="browserMenuNewAIChat">Nieuwe AI Chat</string>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  ~ Copyright (c) 2026 DuckDuckGo
+  ~ Copyright (c) 2026 Orbit
   ~
   ~ Licensed under the Apache License, Version 2.0 (the "License");
   ~ you may not use this file except in compliance with the License.
@@ -19,7 +19,7 @@
 <resources>
     <!-- Settings -->
     <string name="pageTranslationSettingsTitle" instruction="Title of the settings screen and its entry in the main Settings list, for the feature that translates web pages">Käännökset</string>
-    <string name="pageTranslationSettingsDescription">DuckDuckGo kääntää sivuja yksityisesti laitteellasi muutamalla kielellä.</string>
+    <string name="pageTranslationSettingsDescription">Orbit kääntää sivuja yksityisesti laitteellasi muutamalla kielellä.</string>
     <string name="pageTranslationSettingsAskToTranslateToggle" instruction="Toggle: when on, the browser offers to translate pages written in a foreign language">Pyydä sivujen kääntämistä</string>
     <string name="pageTranslationSettingsLanguagePacksHeader" instruction="Section header for the list of downloaded language packs (offline translation models)">Kielipaketit</string>
     <string name="pageTranslationSettingsLanguagePacksEmpty">Yhtään kielipakettia ei ole vielä ladattu</string>

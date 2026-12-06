@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  ~ Copyright (c) 2023 DuckDuckGo
+  ~ Copyright (c) 2023 Orbit
   ~
   ~ Licensed under the Apache License, Version 2.0 (the "License");
   ~ you may not use this file except in compliance with the License.
@@ -93,7 +93,7 @@
     <string name="deleteBookmark" instruction="%1$s is the bookmark name">"Smazat záložku %1$s?"</string>
     <string name="addToFavorites">Přidat do oblíbených</string>
     <string name="editBookmark">Upravit záložku</string>
-    <string name="importBookmarksDescription">Pokud máš záložky uložené v jiném prohlížeči, \nmůžeš je importovat do DuckDuckGo.</string>
+    <string name="importBookmarksDescription">Pokud máš záložky uložené v jiném prohlížeči, \nmůžeš je importovat do Orbit.</string>
     <string name="importBookmarks">Importovat záložky</string>
     <string name="noResultsFor" instruction="%1$s is the search term">Žádné výsledky pro dotaz „%1$s“</string>
     <string name="removeFromFavorites">Smazat z oblíbených</string>

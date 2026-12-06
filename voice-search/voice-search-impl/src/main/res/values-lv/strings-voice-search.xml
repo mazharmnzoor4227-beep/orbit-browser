@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  ~ Copyright (c) 2022 DuckDuckGo
+  ~ Copyright (c) 2022 Orbit
   ~
   ~ Licensed under the Apache License, Version 2.0 (the "License");
   ~ you may not use this file except in compliance with the License.
@@ -20,9 +20,9 @@
     <string name="voiceSearchError">Kaut kas notika nepareizi.Lūdzu, mēģini vēlreiz vēlāk.</string>
     <string name="voiceSearchIconContentDescription">Balss meklēšana</string>
     <string name="voiceSearchListening">Runā tagad</string>
-    <string name="voiceSearchListeningFooter">Audio tiek apstrādāts ierīcē. Tas netiek glabāts, un tam nevar piekļūt neviens, pat ne DuckDuckGo.</string>
+    <string name="voiceSearchListeningFooter">Audio tiek apstrādāts ierīcē. Tas netiek glabāts, un tam nevar piekļūt neviens, pat ne Orbit.</string>
     <string name="voiceSearchNegativeAction">Atcelt</string>
-    <string name="voiceSearchMicAccessDeniedDialogTitle">DuckDuckGo ir nepieciešama piekļuve mikrofonam.</string>
+    <string name="voiceSearchMicAccessDeniedDialogTitle">Orbit ir nepieciešama piekļuve mikrofonam.</string>
     <string name="voiceSearchMicAccessDeniedDialogMessage">Ja vēlies izmantot mūsu privāto meklēšanu ar balsi, ir nepieciešamas mikrofona atļaujas.</string>
     <string name="voiceSearchMicAccessDeniedDialogMessageDuckAi">Ja vēlies izmantot mūsu privātās balss funkcijas, ir nepieciešamas mikrofona atļaujas.</string>
     <string name="voiceSearchMicAccessDeniedDialogChangePermissions">Mainīt atļaujas</string>

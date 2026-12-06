@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  ~ Copyright (c) 2026 DuckDuckGo
+  ~ Copyright (c) 2026 Orbit
   ~
   ~ Licensed under the Apache License, Version 2.0 (the "License");
   ~ you may not use this file except in compliance with the License.
@@ -19,7 +19,7 @@
 <resources>
     <!-- Settings -->
     <string name="pageTranslationSettingsTitle" instruction="Title of the settings screen and its entry in the main Settings list, for the feature that translates web pages">Tłumaczenia</string>
-    <string name="pageTranslationSettingsDescription">DuckDuckGo tłumaczy strony na Twoim urządzeniu z zachowaniem prywatności w kilku językach.</string>
+    <string name="pageTranslationSettingsDescription">Orbit tłumaczy strony na Twoim urządzeniu z zachowaniem prywatności w kilku językach.</string>
     <string name="pageTranslationSettingsAskToTranslateToggle" instruction="Toggle: when on, the browser offers to translate pages written in a foreign language">Pytaj o tłumaczenie stron</string>
     <string name="pageTranslationSettingsLanguagePacksHeader" instruction="Section header for the list of downloaded language packs (offline translation models)">Pakiety językowe</string>
     <string name="pageTranslationSettingsLanguagePacksEmpty">Nie pobrano jeszcze żadnych pakietów językowych</string>

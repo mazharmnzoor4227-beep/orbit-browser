@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  ~ Copyright (c) 2023 DuckDuckGo
+  ~ Copyright (c) 2023 Orbit
   ~
   ~ Licensed under the Apache License, Version 2.0 (the "License");
   ~ you may not use this file except in compliance with the License.
@@ -87,7 +87,7 @@
     <string name="deleteBookmark" instruction="%1$s is the bookmark name">"Ta bort bokmärket %1$s?"</string>
     <string name="addToFavorites">Lägg till i favoriter</string>
     <string name="editBookmark">Redigera bokmärke</string>
-    <string name="importBookmarksDescription">Går det att importera bokmärken som sparats i en \nannan webbläsare till DuckDuckGo?</string>
+    <string name="importBookmarksDescription">Går det att importera bokmärken som sparats i en \nannan webbläsare till Orbit?</string>
     <string name="importBookmarks">Importera bokmärken</string>
     <string name="noResultsFor" instruction="%1$s is the search term">Inga resultat för ”%1$s”</string>
     <string name="removeFromFavorites">Ta bort från favoriter</string>

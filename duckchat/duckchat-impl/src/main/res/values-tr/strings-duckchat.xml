@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  ~ Copyright (c) 2025 DuckDuckGo
+  ~ Copyright (c) 2025 Orbit
   ~
   ~ Licensed under the Apache License, Version 2.0 (the "License");
   ~ you may not use this file except in compliance with the License.
@@ -26,19 +26,19 @@
     <string name="imageCaptureCameraGalleryDisambiguationTitle">Bir resim yükle</string>
     <string name="imageCaptureCameraGalleryDisambiguationGalleryOption">Dosya Seç</string>
     <string name="imageCaptureCameraGalleryDisambiguationCameraOption">Fotoğraf Çek</string>
-    <string name="imageCaptureCameraPermissionDeniedTitle">DuckDuckGo\'nun bu cihazda kamera erişimi istemesine izin ver</string>
-    <string name="imageCaptureCameraPermissionDeniedMessage">Siteler kameranızı yalnızca DuckDuckGo\'nun erişim istemesine izin verirseniz kullanabilir.</string>
+    <string name="imageCaptureCameraPermissionDeniedTitle">Orbit\'nun bu cihazda kamera erişimi istemesine izin ver</string>
+    <string name="imageCaptureCameraPermissionDeniedMessage">Siteler kameranızı yalnızca Orbit\'nun erişim istemesine izin verirseniz kullanabilir.</string>
     <string name="imageCaptureCameraPermissionDeniedPositiveButton">Ayarları Aç</string>
     <string name="imageCaptureCameraPermissionDeniedNegativeButton">Vazgeç</string>
 
     <!-- Content capture for upload -->
     <string name="audioCaptureSoundRecorderUnavailable">Ses kaydediciye erişilemedi</string>
-    <string name="audioCaptureSoundRecorderPermissionDeniedTitle">DuckDuckGo\'nun bu cihazda ses kaydedici erişimi istemesine izin ver</string>
-    <string name="audioCaptureSoundRecorderPermissionDeniedMessage">Siteler, ses kaydediciyi yalnızca DuckDuckGo\'nun erişim istemesine izin verirseniz kullanabilir.</string>
+    <string name="audioCaptureSoundRecorderPermissionDeniedTitle">Orbit\'nun bu cihazda ses kaydedici erişimi istemesine izin ver</string>
+    <string name="audioCaptureSoundRecorderPermissionDeniedMessage">Siteler, ses kaydediciyi yalnızca Orbit\'nun erişim istemesine izin verirseniz kullanabilir.</string>
 
     <!-- Settings -->
     <string name="duck_chat_ai_features_title">AI Özellikleri</string>
-    <string name="duck_chat_settings_activity_description">DuckDuckGo AI özellikleri gizli ve isteğe bağlıdır.\nVerileriniz yapay zekayı eğitmek için kullanılmaz.\n<annotation type="learn_more_link">Daha Fazla Bilgi</annotation></string>
+    <string name="duck_chat_settings_activity_description">Orbit AI özellikleri gizli ve isteğe bağlıdır.\nVerileriniz yapay zekayı eğitmek için kullanılmaz.\n<annotation type="learn_more_link">Daha Fazla Bilgi</annotation></string>
     <string name="duck_chat_enable_duck_ai_setting">Duck.ai</string>
     <string name="duck_chat_enable_duck_ai_setting_description">Popüler 3. taraf AI modelleriyle gizli sohbet et</string>
     <string name="duck_chat_visibility_setting">Tarayıcı menüsü</string>
@@ -99,7 +99,7 @@
     <string name="duckAiSearchAssistVisibilityOften">Sıklıkla</string>
 
     <!-- Duck AI Use Without AI Settings Option -->
-    <string name="duckAiUseWithoutAiTitle">DuckDuckGo\'yu AI Olmadan Kullanın</string>
+    <string name="duckAiUseWithoutAiTitle">Orbit\'yu AI Olmadan Kullanın</string>
     <string name="duckAiUseWithoutAiDescription">Duck.ai\'yi devre dışı bırakır, aramalarda yapay zeka destekli yanıtları gizler ve görsel arama sonuçlarında bilinen yapay zeka spam sitelerini filtreler.</string>
     <string name="duckAiUseWithoutAiDisabledDescription">Tarayıcıda yapay zeka şimdilik devre dışı bırakıldı. Bu nedenle artık yapay zeka destekli yanıtları göremeyecek ve görsel arama sonuçlarında yapay zeka tarafından oluşturulmuş daha az görsel göreceksiniz.</string>
 
@@ -268,7 +268,7 @@
     <string name="duck_ai_chat_history_download_error">Sohbet dışa aktarılamadı</string>
     <string name="duck_ai_chat_history_bulk_download_error">Sohbetler dışa aktarılamadı</string>
 
-    <string name="duckAiChatSearchDuckDuckGo">DuckDuckGo\'da Ara</string>
+    <string name="duckAiChatSearchOrbit">Orbit\'da Ara</string>
     <string name="native_input_chat_hint">Gizli bir şekilde her şeyi sorabilirsiniz…</string>
     <string name="native_input_chat_duck_mode_hint">Yanıtla…</string>
 
@@ -395,7 +395,7 @@
     <!-- Duck.ai ToS consent submit button -->
     <string name="duckChatSubmitAskLabel" instruction="Label of the submit button while the Duck.ai terms are not yet accepted. Required wording from legal, tapping it is how the user accepts.">Sor</string>
     <!-- Duck.ai ToS consent footer -->
-    <string name="duckChatTermsFooterMessage" instruction="Disclaimer under the Duck.ai input. ^1 is the label of the submit button, so the sentence always names the button the user taps. The two annotated phrases are tappable links to the Privacy Policy and the Terms of Service.">DuckDuckGo sohbetlerinizi anonimleştirir. \'^1\' düğmesine tıklayarak <annotation type="privacy_link">Gizlilik Politikamızı</annotation> ve <annotation type="terms_link">Hizmet Şartlarımızı</annotation> kabul etmiş olursunuz.</string>
+    <string name="duckChatTermsFooterMessage" instruction="Disclaimer under the Duck.ai input. ^1 is the label of the submit button, so the sentence always names the button the user taps. The two annotated phrases are tappable links to the Privacy Policy and the Terms of Service.">Orbit sohbetlerinizi anonimleştirir. \'^1\' düğmesine tıklayarak <annotation type="privacy_link">Gizlilik Politikamızı</annotation> ve <annotation type="terms_link">Hizmet Şartlarımızı</annotation> kabul etmiş olursunuz.</string>
     <!-- Duck.ai tab switcher card -->
     <string name="duckAiTabCardChatTypeLabel" instruction="Label on a tab switcher card marking the Duck.ai tab as a text or image chat, as opposed to a voice chat.">Sohbet</string>
     <string name="duckAiTabCardThinkingTitle" instruction="Header on a tab switcher card for a Duck.ai chat whose question has been sent but whose reply has not started yet. The chat title, if any, is shown below it.">Düşünüyor…</string>

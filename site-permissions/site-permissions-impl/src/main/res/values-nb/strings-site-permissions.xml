@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  ~ Copyright (c) 2022 DuckDuckGo
+  ~ Copyright (c) 2022 Orbit
   ~
   ~ Licensed under the Apache License, Version 2.0 (the "License");
   ~ you may not use this file except in compliance with the License.
@@ -30,9 +30,9 @@
     <string name="sitePermissionsDialogRememberMeCheckBox">Husk valget mitt</string>
     <string name="preciseLocationDDGDialogSubtitle">Vi bruker den anonyme posisjonen kun til å levere bedre resultater, i nærheten av deg. I innstillingene kan du administrere posisjonstillatelser du har gitt til enkeltsider.</string>
     <string name="preciseLocationSiteDialogSubtitle">Du kan administrere posisjonstillatelser du har gitt til enkeltsider under Innstillinger.</string>
-    <string name="systemPermissionDialogLocationDeniedTitle">La DuckDuckGo be om posisjonstilgang på denne enheten</string>
-    <string name="systemPermissionDialogLocationDeniedContent">Nettsteder kan bare bruke posisjonen din hvis du lar DuckDuckGo be om tilgang.</string>
-    <string name="sitePermissionsLocationDeniedSnackBarMessage">La DuckDuckGo be om posisjonstilgang</string>
+    <string name="systemPermissionDialogLocationDeniedTitle">La Orbit be om posisjonstilgang på denne enheten</string>
+    <string name="systemPermissionDialogLocationDeniedContent">Nettsteder kan bare bruke posisjonen din hvis du lar Orbit be om tilgang.</string>
+    <string name="sitePermissionsLocationDeniedSnackBarMessage">La Orbit be om posisjonstilgang</string>
 
     <!-- Site Permission -->
     <string name="settingsSitePermissions">Nettstedstillatelser</string>
@@ -45,20 +45,20 @@
     <string name="sitePermissionsDialogContent">Administrer tillatelser i innstillingene</string>
     <string name="sitePermissionsDialogDenyButton">Avvis</string>
     <string name="sitePermissionsDialogAllowButton">Tillat</string>
-    <string name="sitePermissionsCameraAndMicDeniedSnackBarMessage">Tillat DuckDuckGo å be om kamera- og mikrofontilgang</string>
-    <string name="sitePermissionsCameraDeniedSnackBarMessage">Tillat DuckDuckGo å be om kameratilgang</string>
-    <string name="sitePermissionsMicDeniedSnackBarMessage">Tillat DuckDuckGo å be om mikrofontilgang</string>
+    <string name="sitePermissionsCameraAndMicDeniedSnackBarMessage">Tillat Orbit å be om kamera- og mikrofontilgang</string>
+    <string name="sitePermissionsCameraDeniedSnackBarMessage">Tillat Orbit å be om kameratilgang</string>
+    <string name="sitePermissionsMicDeniedSnackBarMessage">Tillat Orbit å be om mikrofontilgang</string>
     <string name="sitePermissionsDeniedSnackBarAction">Tillat</string>
-    <string name="systemPermissionDialogCameraDeniedTitle">Tillat DuckDuckGo å be om kameratilgang på denne enheten</string>
-    <string name="systemPermissionDialogCameraDeniedContent">Nettsteder kan bare bruke kameraet ditt hvis du lar DuckDuckGo be om tilgang.</string>
-    <string name="systemPermissionDialogAudioDeniedTitle">Tillat DuckDuckGo å be om mikrofontilgang på denne enheten</string>
-    <string name="systemPermissionDialogAudioDeniedContent">Nettsteder kan bare bruke mikrofonen din hvis du lar DuckDuckGo be om tilgang.</string>
-    <string name="systemPermissionDialogCameraAndAudioDeniedTitle">Tillat DuckDuckGo å be om kamera- og mikrofontilgang på denne enheten</string>
-    <string name="systemPermissionDialogCameraAndAudioDeniedContent">Nettsteder kan bare bruke kameraet og mikrofonen din hvis du lar DuckDuckGo be om tilgang.</string>
+    <string name="systemPermissionDialogCameraDeniedTitle">Tillat Orbit å be om kameratilgang på denne enheten</string>
+    <string name="systemPermissionDialogCameraDeniedContent">Nettsteder kan bare bruke kameraet ditt hvis du lar Orbit be om tilgang.</string>
+    <string name="systemPermissionDialogAudioDeniedTitle">Tillat Orbit å be om mikrofontilgang på denne enheten</string>
+    <string name="systemPermissionDialogAudioDeniedContent">Nettsteder kan bare bruke mikrofonen din hvis du lar Orbit be om tilgang.</string>
+    <string name="systemPermissionDialogCameraAndAudioDeniedTitle">Tillat Orbit å be om kamera- og mikrofontilgang på denne enheten</string>
+    <string name="systemPermissionDialogCameraAndAudioDeniedContent">Nettsteder kan bare bruke kameraet og mikrofonen din hvis du lar Orbit be om tilgang.</string>
     <string name="systemPermissionsDeniedDialogPositiveButton">Åpne innstillinger</string>
     <string name="systemPermissionsDeniedDialogNegativeButton">Avbryt</string>
     <string name="duckAiMicPermissionDeniedSnackBarMessage">Mikrofontillatelse er nødvendig for talefunksjoner</string>
-    <string name="duckAiMicPermissionDeniedDialogTitle">DuckDuckGo trenger tilgang til mikrofonen</string>
+    <string name="duckAiMicPermissionDeniedDialogTitle">Orbit trenger tilgang til mikrofonen</string>
     <string name="duckAiMicPermissionDeniedDialogContent">Mikrofontillatelser er nødvendig hvis du vil bruke talefunksjoner i Duck.ai</string>
 
     <string name="sitePermissionsSettingsDescription">Nettsteder du besøker, kan be om tilgang til enhetens posisjon, kamera, mikrofon eller DRA-programvare (digital rettighetsadministrasjon). De får ikke tilgang til disse med mindre du uttrykkelig gir dem tillatelse.</string>
@@ -94,21 +94,21 @@
     <string name="sitePermissionsTieredDrmDialogSubtitle">Hvis du ikke tillater det, kan det hende at videoer på nettstedet ikke kan spilles av, men dette nettstedet får ikke tilgang til enhetsidentifikatorer oppgitt av DRM-programvare.</string>
 
     <!-- Reminder dialog -->
-    <string name="sitePermissionsDialogChangePermissionsButton" instruction="Button opening the DuckDuckGo permission settings in the Android system settings app">Endre tillatelser</string>
-    <string name="sitePermissionsTieredSystemDeniedLocationTitle">DuckDuckGo trenger tilgang til posisjonen din</string>
+    <string name="sitePermissionsDialogChangePermissionsButton" instruction="Button opening the Orbit permission settings in the Android system settings app">Endre tillatelser</string>
+    <string name="sitePermissionsTieredSystemDeniedLocationTitle">Orbit trenger tilgang til posisjonen din</string>
     <string name="sitePermissionsTieredSystemDeniedLocationContent">Posisjonstillatelser er nødvendige hvis du vil bruke stedsfunksjoner på dette nettstedet.</string>
-    <string name="sitePermissionsTieredSystemDeniedCameraTitle">DuckDuckGo trenger tilgang til kameraet</string>
+    <string name="sitePermissionsTieredSystemDeniedCameraTitle">Orbit trenger tilgang til kameraet</string>
     <string name="sitePermissionsTieredSystemDeniedCameraContent">Kameratillatelser er nødvendige hvis du vil bruke kamerafunksjoner på dette nettstedet.</string>
-    <string name="sitePermissionsTieredSystemDeniedMicTitle">DuckDuckGo trenger tilgang til mikrofonen din</string>
+    <string name="sitePermissionsTieredSystemDeniedMicTitle">Orbit trenger tilgang til mikrofonen din</string>
     <string name="sitePermissionsTieredSystemDeniedMicContent">Mikrofontillatelser er nødvendige hvis du vil bruke mikrofonfunksjoner på dette nettstedet.</string>
-    <string name="sitePermissionsTieredSystemDeniedCameraAndMicTitle">DuckDuckGo trenger tilgang til kameraet og mikrofonen din</string>
+    <string name="sitePermissionsTieredSystemDeniedCameraAndMicTitle">Orbit trenger tilgang til kameraet og mikrofonen din</string>
     <string name="sitePermissionsTieredSystemDeniedCameraAndMicContent">Kamera- og mikrofontillatelser er nødvendige hvis du vil bruke kamera- og mikrofonfunksjoner på dette nettstedet.</string>
 
     <!-- Denial snackbar -->
-    <string name="sitePermissionsTieredLocationDeniedSnackBarMessage">DuckDuckGo kunne ikke dele posisjonen med dette nettstedet</string>
-    <string name="sitePermissionsTieredCameraDeniedSnackBarMessage">DuckDuckGo kunne ikke gi kameratilgang til dette nettstedet</string>
-    <string name="sitePermissionsTieredMicDeniedSnackBarMessage">DuckDuckGo kunne ikke gi mikrofontilgang til dette nettstedet</string>
-    <string name="sitePermissionsTieredCameraAndMicDeniedSnackBarMessage">DuckDuckGo kunne ikke gi kamera- og mikrofontilgang til dette nettstedet</string>
+    <string name="sitePermissionsTieredLocationDeniedSnackBarMessage">Orbit kunne ikke dele posisjonen med dette nettstedet</string>
+    <string name="sitePermissionsTieredCameraDeniedSnackBarMessage">Orbit kunne ikke gi kameratilgang til dette nettstedet</string>
+    <string name="sitePermissionsTieredMicDeniedSnackBarMessage">Orbit kunne ikke gi mikrofontilgang til dette nettstedet</string>
+    <string name="sitePermissionsTieredCameraAndMicDeniedSnackBarMessage">Orbit kunne ikke gi kamera- og mikrofontilgang til dette nettstedet</string>
 
     <!-- Permission settings redesign -->
     <string name="permissionSettingsAlwaysAllow" instruction="Permission setting option: the site gets the permission without asking">Tillat alltid</string>

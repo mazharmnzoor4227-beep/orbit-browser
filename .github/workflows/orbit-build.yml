@@ -1,0 +1,33 @@
+name: Orbit Build (Test APK)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [develop]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+      - name: Set up JDK
+        uses: actions/setup-java@v6
+        with:
+          java-version-file: .github/.java-version
+          distribution: 'temurin'
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v5
+      - name: Build Orbit test APK (internalDebug)
+        run: |
+          chmod +x gradlew
+          ./gradlew :app:assembleInternalDebug --stacktrace
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: orbit-test-apk
+          path: app/build/outputs/apk/internal/debug/*.apk
+          if-no-files-found: error
