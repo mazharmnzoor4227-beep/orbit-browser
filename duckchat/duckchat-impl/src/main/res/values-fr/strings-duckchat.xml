@@ -268,7 +268,7 @@
     <string name="duck_ai_chat_history_download_error">Impossible d\'exporter la discussion</string>
     <string name="duck_ai_chat_history_bulk_download_error">Impossible d\'exporter les discussions</string>
 
-    <string name="duckAiChatSearchOrbit">Rechercher avec Orbit</string>
+    <string name="duckAiChatSearchDuckDuckGo">Rechercher avec Orbit</string>
     <string name="native_input_chat_hint">Posez toutes vos questions en privé…</string>
     <string name="native_input_chat_duck_mode_hint">Répondre…</string>
 

@@ -268,7 +268,7 @@
     <string name="duck_ai_chat_history_download_error">Sohbet dışa aktarılamadı</string>
     <string name="duck_ai_chat_history_bulk_download_error">Sohbetler dışa aktarılamadı</string>
 
-    <string name="duckAiChatSearchOrbit">Orbit\'da Ara</string>
+    <string name="duckAiChatSearchDuckDuckGo">Orbit\'da Ara</string>
     <string name="native_input_chat_hint">Gizli bir şekilde her şeyi sorabilirsiniz…</string>
     <string name="native_input_chat_duck_mode_hint">Yanıtla…</string>
 

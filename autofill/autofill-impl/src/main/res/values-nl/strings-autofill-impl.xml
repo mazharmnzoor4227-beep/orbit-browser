@@ -290,7 +290,7 @@
     <string name="passwords_import_promo_in_settings_dismiss_text">Verbergen</string>
 
     <!-- Import Bookmarks Strings -->
-    <string name="importToOrbit">Importeren naar Orbit</string>
+    <string name="importToDuckDuckGo">Importeren naar Orbit</string>
     <string name="importBookmarksFromGoogleChromeFolderName">Geïmporteerd vanuit Chrome</string>
     <string name="importBookmarksFromGooglePreImportDialogTitle">Bladwijzers importeren uit Google</string>
     <string name="importBookmarksFromGooglePreImportDialogInstruction">Google kan je vragen om in te loggen of je wachtwoord in te voeren ter bevestiging.</string>

@@ -302,7 +302,7 @@
     <string name="passwords_import_promo_in_settings_dismiss_text">Slėpti</string>
 
     <!-- Import Bookmarks Strings -->
-    <string name="importToOrbit">Importuoti į „Orbit“</string>
+    <string name="importToDuckDuckGo">Importuoti į „Orbit“</string>
     <string name="importBookmarksFromGoogleChromeFolderName">Importuota iš „Chrome“</string>
     <string name="importBookmarksFromGooglePreImportDialogTitle">Importuoti žymes iš „Google“</string>
     <string name="importBookmarksFromGooglePreImportDialogInstruction">„Google“ gali paprašyti tavęs prisijungti arba įvesti slaptažodį patvirtinimui.</string>

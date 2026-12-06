@@ -268,7 +268,7 @@
     <string name="duck_ai_chat_history_download_error">Keskustelua ei voitu viedä</string>
     <string name="duck_ai_chat_history_bulk_download_error">Keskusteluja ei voitu viedä</string>
 
-    <string name="duckAiChatSearchOrbit">Hae Orbitsta</string>
+    <string name="duckAiChatSearchDuckDuckGo">Hae Orbitsta</string>
     <string name="native_input_chat_hint">Kysy mitä tahansa yksityisesti…</string>
     <string name="native_input_chat_duck_mode_hint">Vastaa…</string>
 

@@ -290,7 +290,7 @@
     <string name="passwords_import_promo_in_settings_dismiss_text">Peida</string>
 
     <!-- Import Bookmarks Strings -->
-    <string name="importToOrbit">Impordi Orbit-sse</string>
+    <string name="importToDuckDuckGo">Impordi Orbit-sse</string>
     <string name="importBookmarksFromGoogleChromeFolderName">Imporditud Chrome\'ist</string>
     <string name="importBookmarksFromGooglePreImportDialogTitle">Impordi järjehoidjad Google\'ist</string>
     <string name="importBookmarksFromGooglePreImportDialogInstruction">Google võib paluda sul sisse logida või sisestada kinnitamiseks parooli.</string>

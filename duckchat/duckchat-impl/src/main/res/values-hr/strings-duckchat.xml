@@ -270,7 +270,7 @@
     <string name="duck_ai_chat_history_download_error">Izvoz čavrljanja nije moguć</string>
     <string name="duck_ai_chat_history_bulk_download_error">Izvoz čavrljanja nije uspio</string>
 
-    <string name="duckAiChatSearchOrbit">Pretraži Orbit</string>
+    <string name="duckAiChatSearchDuckDuckGo">Pretraži Orbit</string>
     <string name="native_input_chat_hint">Privatno pitaj bilo što…</string>
     <string name="native_input_chat_duck_mode_hint">Odgovori…</string>
 

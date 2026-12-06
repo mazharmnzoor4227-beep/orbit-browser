@@ -268,7 +268,7 @@
     <string name="duck_ai_chat_history_download_error">Kunne ikke eksportere chat</string>
     <string name="duck_ai_chat_history_bulk_download_error">Kunne ikke eksportere chats</string>
 
-    <string name="duckAiChatSearchOrbit">Søg på Orbit</string>
+    <string name="duckAiChatSearchDuckDuckGo">Søg på Orbit</string>
     <string name="native_input_chat_hint">Spørg om hvad som helst privat …</string>
     <string name="native_input_chat_duck_mode_hint">Svar …</string>
 

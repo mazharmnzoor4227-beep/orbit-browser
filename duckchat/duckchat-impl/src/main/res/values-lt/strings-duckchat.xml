@@ -270,7 +270,7 @@
     <string name="duck_ai_chat_history_download_error">Nepavyko eksportuoti pokalbio</string>
     <string name="duck_ai_chat_history_bulk_download_error">Nepavyko eksportuoti pokalbių</string>
 
-    <string name="duckAiChatSearchOrbit">Ieškoti sistemoje „Orbit“</string>
+    <string name="duckAiChatSearchDuckDuckGo">Ieškoti sistemoje „Orbit“</string>
     <string name="native_input_chat_hint">Klausk bet ko privačiai…</string>
     <string name="native_input_chat_duck_mode_hint">Atsakyk…</string>
 

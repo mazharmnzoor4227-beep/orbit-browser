@@ -269,7 +269,7 @@
     <string name="duck_ai_chat_history_download_error">Nu s-a putut exporta chatul</string>
     <string name="duck_ai_chat_history_bulk_download_error">Nu s-au putut exporta chaturile</string>
 
-    <string name="duckAiChatSearchOrbit">Caută pe Orbit</string>
+    <string name="duckAiChatSearchDuckDuckGo">Caută pe Orbit</string>
     <string name="native_input_chat_hint">Întreabă orice în mod privat…</string>
     <string name="native_input_chat_duck_mode_hint">Răspunde…</string>
 

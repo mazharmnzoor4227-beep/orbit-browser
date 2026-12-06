@@ -302,7 +302,7 @@
     <string name="passwords_import_promo_in_settings_dismiss_text">Skrij se</string>
 
     <!-- Import Bookmarks Strings -->
-    <string name="importToOrbit">Uvoz v Orbit</string>
+    <string name="importToDuckDuckGo">Uvoz v Orbit</string>
     <string name="importBookmarksFromGoogleChromeFolderName">Uvoženo iz Chroma</string>
     <string name="importBookmarksFromGooglePreImportDialogTitle">Uvozi zaznamke iz Googla</string>
     <string name="importBookmarksFromGooglePreImportDialogInstruction">Google vas bo morda prosil, da se prijavite ali vnesete geslo za potrditev.</string>

@@ -290,7 +290,7 @@
     <string name="passwords_import_promo_in_settings_dismiss_text">Gizle</string>
 
     <!-- Import Bookmarks Strings -->
-    <string name="importToOrbit">Orbit\'ya Aktar</string>
+    <string name="importToDuckDuckGo">Orbit\'ya Aktar</string>
     <string name="importBookmarksFromGoogleChromeFolderName">Chrome\'dan İçe Aktarıldı</string>
     <string name="importBookmarksFromGooglePreImportDialogTitle">Google\'dan Yer İşaretlerini İçe Aktar</string>
     <string name="importBookmarksFromGooglePreImportDialogInstruction">Google, onaylamak için oturum açmanızı veya şifre girmenizi isteyebilir.</string>

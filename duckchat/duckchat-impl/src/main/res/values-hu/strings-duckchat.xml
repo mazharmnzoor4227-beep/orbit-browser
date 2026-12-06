@@ -268,7 +268,7 @@
     <string name="duck_ai_chat_history_download_error">Nem sikerült exportálni a csevegést</string>
     <string name="duck_ai_chat_history_bulk_download_error">Nem sikerült exportálni a csevegéseket</string>
 
-    <string name="duckAiChatSearchOrbit">Orbit-keresés</string>
+    <string name="duckAiChatSearchDuckDuckGo">Orbit-keresés</string>
     <string name="native_input_chat_hint">Kérdezz bármit privátban…</string>
     <string name="native_input_chat_duck_mode_hint">Válasz…</string>
 

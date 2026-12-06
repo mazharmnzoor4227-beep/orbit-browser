@@ -270,7 +270,7 @@
     <string name="duck_ai_chat_history_download_error">Klepeta ni bilo mogoče izvoziti</string>
     <string name="duck_ai_chat_history_bulk_download_error">Klepetov ni bilo mogoče izvoziti</string>
 
-    <string name="duckAiChatSearchOrbit">Poišči Orbit</string>
+    <string name="duckAiChatSearchDuckDuckGo">Poišči Orbit</string>
     <string name="native_input_chat_hint">Vprašajte kar koli zasebno …</string>
     <string name="native_input_chat_duck_mode_hint">Odgovori …</string>
 

@@ -290,7 +290,7 @@
     <string name="passwords_import_promo_in_settings_dismiss_text">Αποκρυψη</string>
 
     <!-- Import Bookmarks Strings -->
-    <string name="importToOrbit">Εισαγωγή στο Orbit</string>
+    <string name="importToDuckDuckGo">Εισαγωγή στο Orbit</string>
     <string name="importBookmarksFromGoogleChromeFolderName">Εισαγωγή από το Chrome</string>
     <string name="importBookmarksFromGooglePreImportDialogTitle">Εισαγωγή σελιδοδεικτών από το Google</string>
     <string name="importBookmarksFromGooglePreImportDialogInstruction">Η Google μπορεί να σας ζητήσει να συνδεθείτε ή να εισαγάγετε τον κωδικό πρόσβασής σας για επιβεβαίωση.</string>

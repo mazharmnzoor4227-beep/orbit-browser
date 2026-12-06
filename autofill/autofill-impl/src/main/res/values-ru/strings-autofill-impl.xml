@@ -302,7 +302,7 @@
     <string name="passwords_import_promo_in_settings_dismiss_text">Скрыть</string>
 
     <!-- Import Bookmarks Strings -->
-    <string name="importToOrbit">Импорт в Orbit</string>
+    <string name="importToDuckDuckGo">Импорт в Orbit</string>
     <string name="importBookmarksFromGoogleChromeFolderName">Импортировано из Chrome</string>
     <string name="importBookmarksFromGooglePreImportDialogTitle">Импортировать закладки из Google</string>
     <string name="importBookmarksFromGooglePreImportDialogInstruction">Google может попросить вас войти в систему или ввести пароль для подтверждения.</string>

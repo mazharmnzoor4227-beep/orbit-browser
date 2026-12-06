@@ -286,7 +286,7 @@
     <string name="passwords_import_promo_in_settings_dismiss_text">Hide</string>
 
     <!-- Import Bookmarks Strings -->
-    <string name="importToOrbit">Import to Orbit</string>
+    <string name="importToDuckDuckGo">Import to Orbit</string>
     <string name="importBookmarksFromGoogleChromeFolderName">Imported from Chrome</string>
     <string name="importBookmarksFromGooglePreImportDialogTitle">Import Bookmarks From Google</string>
     <string name="importBookmarksFromGooglePreImportDialogInstruction">Google may ask you to sign in or enter your password to confirm.</string>

@@ -270,7 +270,7 @@
     <string name="duck_ai_chat_history_download_error">Nepodarilo sa exportovať chat</string>
     <string name="duck_ai_chat_history_bulk_download_error">Nepodarilo sa exportovať čety</string>
 
-    <string name="duckAiChatSearchOrbit">Vyhľadať v Orbit</string>
+    <string name="duckAiChatSearchDuckDuckGo">Vyhľadať v Orbit</string>
     <string name="native_input_chat_hint">Spýtaj sa na čokoľvek súkromne…</string>
     <string name="native_input_chat_duck_mode_hint">Odpovedať…</string>
 

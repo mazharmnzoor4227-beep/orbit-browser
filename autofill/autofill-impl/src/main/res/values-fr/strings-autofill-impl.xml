@@ -290,7 +290,7 @@
     <string name="passwords_import_promo_in_settings_dismiss_text">Masquer</string>
 
     <!-- Import Bookmarks Strings -->
-    <string name="importToOrbit">Importer dans Orbit</string>
+    <string name="importToDuckDuckGo">Importer dans Orbit</string>
     <string name="importBookmarksFromGoogleChromeFolderName">Importé depuis Chrome</string>
     <string name="importBookmarksFromGooglePreImportDialogTitle">Importer des signets depuis Google</string>
     <string name="importBookmarksFromGooglePreImportDialogInstruction">Google peut vous demander de vous connecter ou de saisir votre mot de passe pour confirmer.</string>

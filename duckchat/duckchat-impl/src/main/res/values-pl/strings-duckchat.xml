@@ -270,7 +270,7 @@
     <string name="duck_ai_chat_history_download_error">Nie udało się wyeksportować czatu</string>
     <string name="duck_ai_chat_history_bulk_download_error">Nie udało się wyeksportować czatów</string>
 
-    <string name="duckAiChatSearchOrbit">Szukaj w Orbit</string>
+    <string name="duckAiChatSearchDuckDuckGo">Szukaj w Orbit</string>
     <string name="native_input_chat_hint">Zapytaj o cokolwiek prywatnie…</string>
     <string name="native_input_chat_duck_mode_hint">Odpowiedz…</string>
 

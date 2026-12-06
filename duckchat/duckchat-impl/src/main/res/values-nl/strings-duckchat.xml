@@ -268,7 +268,7 @@
     <string name="duck_ai_chat_history_download_error">Kan chat niet exporteren</string>
     <string name="duck_ai_chat_history_bulk_download_error">Kan chats niet exporteren</string>
 
-    <string name="duckAiChatSearchOrbit">Zoek in Orbit</string>
+    <string name="duckAiChatSearchDuckDuckGo">Zoek in Orbit</string>
     <string name="native_input_chat_hint">Vraag iets privé…</string>
     <string name="native_input_chat_duck_mode_hint">Antwoord…</string>
 

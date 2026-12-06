@@ -270,7 +270,7 @@
     <string name="duck_ai_chat_history_download_error">Не удалось экспортировать чат</string>
     <string name="duck_ai_chat_history_bulk_download_error">Не удалось экспортировать чаты</string>
 
-    <string name="duckAiChatSearchOrbit">Поиск в Orbit</string>
+    <string name="duckAiChatSearchDuckDuckGo">Поиск в Orbit</string>
     <string name="native_input_chat_hint">Задайте любой вопрос, сохраняя конфиденциальность…</string>
     <string name="native_input_chat_duck_mode_hint">Ответить…</string>
 

@@ -302,7 +302,7 @@
     <string name="passwords_import_promo_in_settings_dismiss_text">Skrýt</string>
 
     <!-- Import Bookmarks Strings -->
-    <string name="importToOrbit">Import do Orbit</string>
+    <string name="importToDuckDuckGo">Import do Orbit</string>
     <string name="importBookmarksFromGoogleChromeFolderName">Importováno z Chromu</string>
     <string name="importBookmarksFromGooglePreImportDialogTitle">Importovat záložky z Googlu</string>
     <string name="importBookmarksFromGooglePreImportDialogInstruction">Google tě může požádat o přihlášení nebo potvrzení zadáním hesla.</string>

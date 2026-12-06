@@ -268,7 +268,7 @@
     <string name="duck_ai_chat_history_download_error">Неуспешно експортиране на чата</string>
     <string name="duck_ai_chat_history_bulk_download_error">Неуспешно експортиране на чатове</string>
 
-    <string name="duckAiChatSearchOrbit">Търсене с Orbit</string>
+    <string name="duckAiChatSearchDuckDuckGo">Търсене с Orbit</string>
     <string name="native_input_chat_hint">Задайте въпрос поверително…</string>
     <string name="native_input_chat_duck_mode_hint">Отговор…</string>
 

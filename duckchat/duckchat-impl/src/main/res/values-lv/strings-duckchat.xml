@@ -269,7 +269,7 @@
     <string name="duck_ai_chat_history_download_error">Nevarēja eksportēt tērzēšanu</string>
     <string name="duck_ai_chat_history_bulk_download_error">Neizdevās eksportēt tērzēšanas</string>
 
-    <string name="duckAiChatSearchOrbit">Meklēt Orbit</string>
+    <string name="duckAiChatSearchDuckDuckGo">Meklēt Orbit</string>
     <string name="native_input_chat_hint">Jautā jebko privāti…</string>
     <string name="native_input_chat_duck_mode_hint">Atbildēt…</string>
 

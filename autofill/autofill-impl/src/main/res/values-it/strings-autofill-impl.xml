@@ -290,7 +290,7 @@
     <string name="passwords_import_promo_in_settings_dismiss_text">Nascondi</string>
 
     <!-- Import Bookmarks Strings -->
-    <string name="importToOrbit">Importa in Orbit</string>
+    <string name="importToDuckDuckGo">Importa in Orbit</string>
     <string name="importBookmarksFromGoogleChromeFolderName">Importato da Chrome</string>
     <string name="importBookmarksFromGooglePreImportDialogTitle">Importa segnalibri da Google</string>
     <string name="importBookmarksFromGooglePreImportDialogInstruction">Google potrebbe chiederti di effettuare l\'accesso o di inserire la tua password per confermare.</string>

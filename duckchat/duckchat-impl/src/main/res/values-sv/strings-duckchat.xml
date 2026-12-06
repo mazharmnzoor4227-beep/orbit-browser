@@ -268,7 +268,7 @@
     <string name="duck_ai_chat_history_download_error">Kunde inte exportera chatt</string>
     <string name="duck_ai_chat_history_bulk_download_error">Kunde inte exportera chattar</string>
 
-    <string name="duckAiChatSearchOrbit">Sök Orbit</string>
+    <string name="duckAiChatSearchDuckDuckGo">Sök Orbit</string>
     <string name="native_input_chat_hint">Fråga vad som helst privat…</string>
     <string name="native_input_chat_duck_mode_hint">Svara…</string>
 

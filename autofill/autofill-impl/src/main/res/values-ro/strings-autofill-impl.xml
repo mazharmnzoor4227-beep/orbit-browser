@@ -296,7 +296,7 @@
     <string name="passwords_import_promo_in_settings_dismiss_text">Ascunde</string>
 
     <!-- Import Bookmarks Strings -->
-    <string name="importToOrbit">Importă în Orbit</string>
+    <string name="importToDuckDuckGo">Importă în Orbit</string>
     <string name="importBookmarksFromGoogleChromeFolderName">Importat din Chrome</string>
     <string name="importBookmarksFromGooglePreImportDialogTitle">Importă marcajele din Google</string>
     <string name="importBookmarksFromGooglePreImportDialogInstruction">Google îți poate solicita să te conectezi sau să completezi parola pentru a confirma.</string>

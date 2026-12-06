@@ -268,7 +268,7 @@
     <string name="duck_ai_chat_history_download_error">Non è possibile esportare la chat</string>
     <string name="duck_ai_chat_history_bulk_download_error">Non è stato possibile esportare le chat</string>
 
-    <string name="duckAiChatSearchOrbit">Cerca con Orbit</string>
+    <string name="duckAiChatSearchDuckDuckGo">Cerca con Orbit</string>
     <string name="native_input_chat_hint">Chiedi qualsiasi cosa in privato…</string>
     <string name="native_input_chat_duck_mode_hint">Rispondi…</string>
 

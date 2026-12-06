@@ -268,7 +268,7 @@
     <string name="duck_ai_chat_history_download_error">Vestlust ei õnnestunud eksportida</string>
     <string name="duck_ai_chat_history_bulk_download_error">Vestlusi ei õnnestunud eksportida</string>
 
-    <string name="duckAiChatSearchOrbit">Orbit otsing</string>
+    <string name="duckAiChatSearchDuckDuckGo">Orbit otsing</string>
     <string name="native_input_chat_hint">Küsi ükskõik mida privaatselt…</string>
     <string name="native_input_chat_duck_mode_hint">Vasta...</string>
 

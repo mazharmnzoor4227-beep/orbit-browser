@@ -290,7 +290,7 @@
     <string name="passwords_import_promo_in_settings_dismiss_text">Skjul</string>
 
     <!-- Import Bookmarks Strings -->
-    <string name="importToOrbit">Importer til Orbit</string>
+    <string name="importToDuckDuckGo">Importer til Orbit</string>
     <string name="importBookmarksFromGoogleChromeFolderName">Importert fra Chrome</string>
     <string name="importBookmarksFromGooglePreImportDialogTitle">Importer bokmerker fra Google</string>
     <string name="importBookmarksFromGooglePreImportDialogInstruction">Google kan be deg om å logge inn eller skrive inn passordet ditt for å bekrefte.</string>

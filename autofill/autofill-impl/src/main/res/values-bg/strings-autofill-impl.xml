@@ -290,7 +290,7 @@
     <string name="passwords_import_promo_in_settings_dismiss_text">Скрий</string>
 
     <!-- Import Bookmarks Strings -->
-    <string name="importToOrbit">Импортиране в Orbit</string>
+    <string name="importToDuckDuckGo">Импортиране в Orbit</string>
     <string name="importBookmarksFromGoogleChromeFolderName">Импортирано от Chrome</string>
     <string name="importBookmarksFromGooglePreImportDialogTitle">Импортирай отметки от Google</string>
     <string name="importBookmarksFromGooglePreImportDialogInstruction">Google може да ви помоли да влезете или да въведете паролата си, за да потвърдите.</string>

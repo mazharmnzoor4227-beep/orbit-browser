@@ -290,7 +290,7 @@
     <string name="passwords_import_promo_in_settings_dismiss_text">Elrejtés</string>
 
     <!-- Import Bookmarks Strings -->
-    <string name="importToOrbit">Importálás a DuckDuckGóba</string>
+    <string name="importToDuckDuckGo">Importálás a DuckDuckGóba</string>
     <string name="importBookmarksFromGoogleChromeFolderName">Chrome-ból importálva</string>
     <string name="importBookmarksFromGooglePreImportDialogTitle">Könyvjelzők importálása a Google-ből</string>
     <string name="importBookmarksFromGooglePreImportDialogInstruction">A Google megkérhet, hogy jelentkezz be, vagy a megerősítéshez add meg a jelszavad.</string>
